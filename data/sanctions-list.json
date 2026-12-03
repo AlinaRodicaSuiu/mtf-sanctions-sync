@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-01",
+  "last_synchronised": "2026-12-03",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Mon, 23 Nov 2026 17:32:54 GMT",
+      "last_updated": "Wed, 02 Dec 2026 14:33:19 GMT",
       "fetched_this_run": true
     },
     {
@@ -19,7 +19,7 @@
       "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
       "license": "Open Government Licence v3.0",
       "code": "UK",
-      "last_updated": "Tue, 01 Dec 2026 10:09:58 GMT",
+      "last_updated": "Wed, 02 Dec 2026 06:00:32 GMT",
       "fetched_this_run": true
     },
     {
@@ -228136,7 +228136,7 @@
       "aliases": [],
       "country": null,
       "program": "RUSSIA-EO14024",
-      "listing_date": null,
+      "listing_date": "02/12/2026",
       "imo": null,
       "flag": "-0-",
       "vessel_type": "-0-",
@@ -228146,6 +228146,11 @@
           "code": "OFAC",
           "source_id": "SDN-41113",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3824",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
     },
@@ -272361,10 +272366,12 @@
       "id": "mtf-12855",
       "type": "entity",
       "name": "JOINT STOCK COMPANY VREMYA CH",
-      "aliases": [],
+      "aliases": [
+        "JOINT STOCK COMPANY 'VREMYA-CH'"
+      ],
       "country": null,
       "program": "RUSSIA-EO14024",
-      "listing_date": null,
+      "listing_date": "02/12/2026",
       "imo": null,
       "flag": "-0-",
       "vessel_type": "-0-",
@@ -272374,6 +272381,11 @@
           "code": "OFAC",
           "source_id": "SDN-47211",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3826",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
     },
@@ -277527,7 +277539,7 @@
       "aliases": [],
       "country": null,
       "program": "RUSSIA-EO14024",
-      "listing_date": null,
+      "listing_date": "02/12/2026",
       "imo": null,
       "flag": "-0-",
       "vessel_type": "-0-",
@@ -277537,6 +277549,11 @@
           "code": "OFAC",
           "source_id": "SDN-47574",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3828",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
     },
@@ -302399,7 +302416,7 @@
       "aliases": [],
       "country": null,
       "program": "RUSSIA-EO14024",
-      "listing_date": null,
+      "listing_date": "02/12/2026",
       "imo": null,
       "flag": "-0-",
       "vessel_type": "-0-",
@@ -302409,6 +302426,26 @@
           "code": "OFAC",
           "source_id": "SDN-49406",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3816",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3816",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3816",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3816",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
     },
@@ -411241,6 +411278,26 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59176",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52273",
+      "type": "person",
+      "name": "BUTT, Omer Farooq",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59177",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -867448,6 +867505,971 @@
         {
           "code": "UK",
           "source_id": "RUS3811",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52274",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY CNC PLUS",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3812",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3812",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52275",
+      "type": "entity",
+      "name": "CNCPLUS LIMITED LIABILITY COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3812",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3812",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52276",
+      "type": "entity",
+      "name": "LLC CNC PLUS",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3812",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3812",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52277",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52278",
+      "type": "entity",
+      "name": "IC WISE-TECH LLC",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52279",
+      "type": "entity",
+      "name": "Limited Liability Company ELCOM Engineering Company",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52280",
+      "type": "entity",
+      "name": "Limited Liability Company Engineering Company Elkom",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52281",
+      "type": "entity",
+      "name": "LLC ELCOM Engineering Company",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52282",
+      "type": "entity",
+      "name": "LLC IK ELKOM",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52283",
+      "type": "entity",
+      "name": "LLC IK VAIZ-TECH",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3813",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52284",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3814",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52285",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY SCIENTIFIC AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3814",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52286",
+      "type": "entity",
+      "name": "LLC NPP UNIVERSAL PRIBOR",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3814",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52287",
+      "type": "entity",
+      "name": "NPP UNIVERSAL PRIBOR LLC",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3814",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52288",
+      "type": "entity",
+      "name": "SCIENTIFIC AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3814",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52289",
+      "type": "entity",
+      "name": "UNIVERSAL PRIBOR, OOO NPP",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3814",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52290",
+      "type": "entity",
+      "name": "Maksim Vladimirovich FILCHENKOV",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3815",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3815",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3815",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3815",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52291",
+      "type": "entity",
+      "name": "JOINT STOCK COMPANY GEOFIZIKA COSMOS",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3817",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52292",
+      "type": "entity",
+      "name": "AKTSIONERNOE OBSHCHESTVO NAUCHNO PROIZVODSTVENNOE PREDPRIIATIE GEOFIZIKA KOSMOS",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3817",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52293",
+      "type": "entity",
+      "name": "AO NPP GEOFIZIKA KOSMOS",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3817",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52294",
+      "type": "entity",
+      "name": "GEOFIZIKA",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3817",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52295",
+      "type": "entity",
+      "name": "JOINT STOCK COMPANY 'GEOFISIKA KOSMOS'",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3817",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52296",
+      "type": "entity",
+      "name": "NPP GEOPHYSICS-COSMOS",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3817",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52297",
+      "type": "entity",
+      "name": "MAISON DU COMMERCE DU TOGO",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52298",
+      "type": "entity",
+      "name": "AMANI AI",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52299",
+      "type": "entity",
+      "name": "MCT",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52300",
+      "type": "entity",
+      "name": "TOGO TRADE HOUSE",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3818",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52301",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY ERSTVAK",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3819",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52302",
+      "type": "entity",
+      "name": "ERSTEVAK LIMITED COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3819",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52303",
+      "type": "entity",
+      "name": "ERSTVAK",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3819",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52304",
+      "type": "entity",
+      "name": "ERSTVAK LIMITED LIABILITY COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3819",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52305",
+      "type": "entity",
+      "name": "MAUNDER MASCHINEN LIMITED LIABILITY COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "RUS3820",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52306",
+      "type": "entity",
+      "name": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3821",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52307",
+      "type": "entity",
+      "name": "BUREAU 1440 LIMITED LIABILITY COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3822",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52308",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY 5S GROUP",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3823",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52309",
+      "type": "entity",
+      "name": "Limited Liability Company '5c Group'",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3823",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52310",
+      "type": "entity",
+      "name": "ICS Holding",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3824",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52311",
+      "type": "entity",
+      "name": "Limited Liability Company 'IKS Holding'",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3824",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52312",
+      "type": "entity",
+      "name": "Limited Liability Company 'IX Holding'",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3824",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52313",
+      "type": "entity",
+      "name": "X Holding",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3824",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52314",
+      "type": "entity",
+      "name": "JOINT STOCK COMPANY FAB RASSVET",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3825",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52315",
+      "type": "entity",
+      "name": "LIMITED LIABILITY COMPANY ENTERPRISE ELTEX",
+      "aliases": [],
+      "country": null,
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "02/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "RUS3827",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
