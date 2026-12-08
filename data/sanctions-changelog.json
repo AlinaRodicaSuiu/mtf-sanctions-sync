@@ -417325,6 +417325,1584 @@
       "entity_id": "mtf-14344",
       "action": "modified",
       "note": "Record updated: JOINT STOCK COMPANY URALREDMET"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52316",
+      "action": "added",
+      "note": "New listing detected: SAPPHIRE MARITIME LTD"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52317",
+      "action": "added",
+      "note": "New listing detected: IVANOV, Mykhailo"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52318",
+      "action": "added",
+      "note": "New listing detected: HAO FAN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52319",
+      "action": "added",
+      "note": "New listing detected: POWERFUL SUPER LIMITED"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52320",
+      "action": "added",
+      "note": "New listing detected: ZINGER SHIPPING LLC FZ"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52321",
+      "action": "added",
+      "note": "New listing detected: SALUTE LEGEND"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52322",
+      "action": "added",
+      "note": "New listing detected: ALLIED CHARTERING S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52323",
+      "action": "added",
+      "note": "New listing detected: KUZNETSOV, Oleksii"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52324",
+      "action": "added",
+      "note": "New listing detected: ROMANOVSCAIA, Ludmila"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52325",
+      "action": "added",
+      "note": "New listing detected: MRK SHIPMANAGEMENT SRL"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52326",
+      "action": "added",
+      "note": "New listing detected: BARANSKYI, Viktor"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52327",
+      "action": "added",
+      "note": "New listing detected: EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52328",
+      "action": "added",
+      "note": "New listing detected: STERGIOPOULOS, Alexandros"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52329",
+      "action": "added",
+      "note": "New listing detected: ZOLOS SHIPPING SRL"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52330",
+      "action": "added",
+      "note": "New listing detected: SAMSON, Alina"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52331",
+      "action": "added",
+      "note": "New listing detected: OCEAN WIND SHIPPING LTD"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52332",
+      "action": "added",
+      "note": "New listing detected: FLOURIS, Ioannis"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52333",
+      "action": "added",
+      "note": "New listing detected: HAMED, Karim Mohamed Osman"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52334",
+      "action": "added",
+      "note": "New listing detected: CHRISTOFORIDI, Labrini"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52335",
+      "action": "added",
+      "note": "New listing detected: ARADAS ENERGY FZCO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52336",
+      "action": "added",
+      "note": "New listing detected: AMSTRAD MARITIME LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52337",
+      "action": "added",
+      "note": "New listing detected: IALAIA, Ariadne"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52338",
+      "action": "added",
+      "note": "New listing detected: DOMINION SHIP SERVICES LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52339",
+      "action": "added",
+      "note": "New listing detected: EVERLOADING LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52340",
+      "action": "added",
+      "note": "New listing detected: OLIMA SHIP SERVICES LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52341",
+      "action": "added",
+      "note": "New listing detected: AVERIN, Kirill Vladimirovich"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52342",
+      "action": "added",
+      "note": "New listing detected: PORTO SHIPPING LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52343",
+      "action": "added",
+      "note": "New listing detected: PROGRESSIVE TANKERS LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52344",
+      "action": "added",
+      "note": "New listing detected: SELMA SHIPPING LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52345",
+      "action": "added",
+      "note": "New listing detected: NAEMA TRADING LP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52346",
+      "action": "added",
+      "note": "New listing detected: VICTORIA SHIPPING VENTURES LLC FZ"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52347",
+      "action": "added",
+      "note": "New listing detected: AMSTRAD MARITIME CO., LIMITED"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52348",
+      "action": "added",
+      "note": "New listing detected: SYNC SOLUTION, SRL"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52349",
+      "action": "added",
+      "note": "New listing detected: BUREVESTMARIN LLC"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52350",
+      "action": "added",
+      "note": "New listing detected: LAKAN PRISON"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52351",
+      "action": "added",
+      "note": "New listing detected: Justin BITAKWIRA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52352",
+      "action": "added",
+      "note": "New listing detected: Justin Gacheri MUSANGA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52353",
+      "action": "added",
+      "note": "New listing detected: Eugène NKUBITO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52354",
+      "action": "added",
+      "note": "New listing detected: Joseph MUSANGA BAHATI"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52355",
+      "action": "added",
+      "note": "New listing detected: Oksana Viktorovna VYUNIK"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52356",
+      "action": "added",
+      "note": "New listing detected: Oksana Gennadyevna DOBROREZ"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52357",
+      "action": "added",
+      "note": "New listing detected: Alexandr Sergeevich GRIDENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52358",
+      "action": "added",
+      "note": "New listing detected: Aleksandr Gennadyevich KOMBAROV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52359",
+      "action": "added",
+      "note": "New listing detected: Anatoly Mkanovich AVIDZBA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52360",
+      "action": "added",
+      "note": "New listing detected: Andrei Aleksandrovich KOSITCHENKOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52361",
+      "action": "added",
+      "note": "New listing detected: Andrey Anatolyevich KOVGANKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52362",
+      "action": "added",
+      "note": "New listing detected: Anna Igorevna EREMENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52363",
+      "action": "added",
+      "note": "New listing detected: Sergei Sergeevich DOBROVOLSKY"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52364",
+      "action": "added",
+      "note": "New listing detected: Roman Alexandrovich CHESTNY"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52365",
+      "action": "added",
+      "note": "New listing detected: Andrey Andreevich BONDARENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52366",
+      "action": "added",
+      "note": "New listing detected: Polina Igorevna TSVETKOVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52367",
+      "action": "added",
+      "note": "New listing detected: Petr Vladimirovich PYATIBRATOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52368",
+      "action": "added",
+      "note": "New listing detected: Taras Sergeyevich GENOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52369",
+      "action": "added",
+      "note": "New listing detected: Svetlana Vasilievna ZAPOROZHSKAYA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52370",
+      "action": "added",
+      "note": "New listing detected: Aleksandr Nikoaevich BEBESHKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52371",
+      "action": "added",
+      "note": "New listing detected: Serhiy Hennadiyovych ARBUZOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52372",
+      "action": "added",
+      "note": "New listing detected: Sergey Yuryevich BEZPYATOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52373",
+      "action": "added",
+      "note": "New listing detected: Sergey Vasilievich BOGATYRENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52374",
+      "action": "added",
+      "note": "New listing detected: Darya Vitalyevna KRIVOPALOVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52375",
+      "action": "added",
+      "note": "New listing detected: Anton Igorevich STAROSTIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52376",
+      "action": "added",
+      "note": "New listing detected: Yuriy Ivanovich KOVALEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52377",
+      "action": "added",
+      "note": "New listing detected: Viktor Viktorovich NIKOLAENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52378",
+      "action": "added",
+      "note": "New listing detected: Aleksandr Pavlovich BARANOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52379",
+      "action": "added",
+      "note": "New listing detected: Aleksandr Vladimirovich BUYANOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52380",
+      "action": "added",
+      "note": "New listing detected: Alyona Valeryevna BULGAKOVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52381",
+      "action": "added",
+      "note": "New listing detected: Anatoly Vladimirovich SYSOYEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52382",
+      "action": "added",
+      "note": "New listing detected: Andrei Nikolaevich SHEKUN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52383",
+      "action": "added",
+      "note": "New listing detected: Pyotr Nikolaevich DANILIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52384",
+      "action": "added",
+      "note": "New listing detected: Sergei Anatolyevich AGEEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52385",
+      "action": "added",
+      "note": "New listing detected: Vasilina Vasilyevna KULIYEVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52386",
+      "action": "added",
+      "note": "New listing detected: Vladislav Vladimirovich ZHUKOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52387",
+      "action": "added",
+      "note": "New listing detected: Aleksei Nikolaevich TIKHOMIROV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52388",
+      "action": "added",
+      "note": "New listing detected: Andrei Petrovich KRAMAR"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52389",
+      "action": "added",
+      "note": "New listing detected: Andrei Vladimirovich BOROVSKIKH"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52390",
+      "action": "added",
+      "note": "New listing detected: Artur Vadimovich MAKIENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52391",
+      "action": "added",
+      "note": "New listing detected: Artyom Aleksandrovich GORDIENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52392",
+      "action": "added",
+      "note": "New listing detected: Daniil Sergeevich SHUPENYA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52393",
+      "action": "added",
+      "note": "New listing detected: Georgii Konstantinovich SELEZNYOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52394",
+      "action": "added",
+      "note": "New listing detected: Irina Yulyevna KUKSENKOVA (born SOKIRKO)"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52395",
+      "action": "added",
+      "note": "New listing detected: Dmitrii Aleksandrovich VASILIKHIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52396",
+      "action": "added",
+      "note": "New listing detected: Yurii Yuryevich YURYEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52397",
+      "action": "added",
+      "note": "New listing detected: Yurii Yuryevich NESTERENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52398",
+      "action": "added",
+      "note": "New listing detected: Yurii Petrovich ONISHCHUK"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52399",
+      "action": "added",
+      "note": "New listing detected: Yelena Leonidovna DMITRUK"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52400",
+      "action": "added",
+      "note": "New listing detected: Yanina Petrovna PAVLENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52401",
+      "action": "added",
+      "note": "New listing detected: Vladimir Viktorovich ZHUK"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52402",
+      "action": "added",
+      "note": "New listing detected: Denis Evgenyevich KARAYANI"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52403",
+      "action": "added",
+      "note": "New listing detected: Galina Aleksandrovna DUBROVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52404",
+      "action": "added",
+      "note": "New listing detected: Gennadii Viktorovich TARAKANOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52405",
+      "action": "added",
+      "note": "New listing detected: Gennadii Vladimirovich KOVALENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52406",
+      "action": "added",
+      "note": "New listing detected: Vadim Vladimirovich KOLESNIK"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52407",
+      "action": "added",
+      "note": "New listing detected: Taymuraz Magometovich MALKAROV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52408",
+      "action": "added",
+      "note": "New listing detected: Svetlana Nikolaevna SHABELNIKOVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52409",
+      "action": "added",
+      "note": "New listing detected: Sergei Nikolaevich ZINOVYEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52410",
+      "action": "added",
+      "note": "New listing detected: Sergei Valerievich MAKAROV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52411",
+      "action": "added",
+      "note": "New listing detected: Sergei Leonidovich BARYBIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52412",
+      "action": "added",
+      "note": "New listing detected: Sergei Alekandrovich YEROPUTOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52413",
+      "action": "added",
+      "note": "New listing detected: Sergei Aleksandrovich BELOKOPYTOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52414",
+      "action": "added",
+      "note": "New listing detected: Roman Anatolyevich YUKHNENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52415",
+      "action": "added",
+      "note": "New listing detected: Ramil Linarovich ZAMALETDINOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52416",
+      "action": "added",
+      "note": "New listing detected: Pyotr Vladimirovich VAKULENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52417",
+      "action": "added",
+      "note": "New listing detected: Olga Mikhailovna PANOVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52418",
+      "action": "added",
+      "note": "New listing detected: Vladimir Alekseevich BRAKOVENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52419",
+      "action": "added",
+      "note": "New listing detected: Vitalii Viktorovich NARIZHNY"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52420",
+      "action": "added",
+      "note": "New listing detected: Maksim Yuryevich KABANOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52421",
+      "action": "added",
+      "note": "New listing detected: Kseniya Sergeevna KISELEVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52422",
+      "action": "added",
+      "note": "New listing detected: Kirill Alekseevich PEROV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52423",
+      "action": "added",
+      "note": "New listing detected: Ivan Vladimirovich SHUMAKOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52424",
+      "action": "added",
+      "note": "New listing detected: Ivan Petrovich PAVLICHENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52425",
+      "action": "added",
+      "note": "New listing detected: Oleg Aleksandrovich SLYUSARENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52426",
+      "action": "added",
+      "note": "New listing detected: Oleg Viktorovich NOVITSKY"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52427",
+      "action": "added",
+      "note": "New listing detected: Aleksandr Vladimirovich TUROV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52428",
+      "action": "added",
+      "note": "New listing detected: Igor Grigoryevich SHCHEPELIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52429",
+      "action": "added",
+      "note": "New listing detected: Nikolai Olegovich SYTOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52430",
+      "action": "added",
+      "note": "New listing detected: Nikolai Georgievich POPOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52431",
+      "action": "added",
+      "note": "New listing detected: Nikolai Aleksandrovich NOVIKOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52432",
+      "action": "added",
+      "note": "New listing detected: NoName05716"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52433",
+      "action": "added",
+      "note": "New listing detected: 5 Segond"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52434",
+      "action": "added",
+      "note": "New listing detected: 400 Mawozo"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52435",
+      "action": "added",
+      "note": "New listing detected: Gran Ravine"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52436",
+      "action": "added",
+      "note": "New listing detected: Krazé Baryè"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52437",
+      "action": "added",
+      "note": "New listing detected: Joint Stock Company ABS ZEIM Automation"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52438",
+      "action": "added",
+      "note": "New listing detected: Open Joint Stock Company All-Russian Scientific Research, Design and Technological Institute of Relay Construction with pilot production"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52439",
+      "action": "added",
+      "note": "New listing detected: Irina Vladimirovna KHARISOVA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52440",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company Asset Automation"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52441",
+      "action": "added",
+      "note": "New listing detected: Joint Stock Company Sokol Asset"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52442",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company Asset Electro"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52443",
+      "action": "added",
+      "note": "New listing detected: Pavel NIKITIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52444",
+      "action": "added",
+      "note": "New listing detected: Oleg Nikolaevich YEVTUSHENKO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52445",
+      "action": "added",
+      "note": "New listing detected: LLC Izovac"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52446",
+      "action": "added",
+      "note": "New listing detected: LLC Engineering Group"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52447",
+      "action": "added",
+      "note": "New listing detected: JSC Research Institute of Technical Systems Sinvent"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52448",
+      "action": "added",
+      "note": "New listing detected: ERA Military Innovation Technopolis"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52449",
+      "action": "added",
+      "note": "New listing detected: JSC Lavochkin Research and Production Association"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52450",
+      "action": "added",
+      "note": "New listing detected: Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52451",
+      "action": "added",
+      "note": "New listing detected: CJSC Gefest and T"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52452",
+      "action": "added",
+      "note": "New listing detected: JSC Research Institute of Precision Instruments NII TP"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52453",
+      "action": "added",
+      "note": "New listing detected: Xinxiang Richful Lubricant Additive Company"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52454",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company Izhevsk Aviation Plant"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52455",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company TKH-Invest"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52456",
+      "action": "added",
+      "note": "New listing detected: Shenzhen Minghuaxin"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52457",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company Lukoil-Western Siberia"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52458",
+      "action": "added",
+      "note": "New listing detected: Bekhan Ibrahimovich OZDOYEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52459",
+      "action": "added",
+      "note": "New listing detected: Vasiliy Nikolaevich TIKMENOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52460",
+      "action": "added",
+      "note": "New listing detected: Maxim Sergeevich VAKSTEIN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52461",
+      "action": "added",
+      "note": "New listing detected: Orchid Shipmanagement LLC-FZ"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52462",
+      "action": "added",
+      "note": "New listing detected: Aleksei Lvovich RAKHMANOV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52463",
+      "action": "added",
+      "note": "New listing detected: Konstantin Valerievych ROGACH"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52464",
+      "action": "added",
+      "note": "New listing detected: Transbunker-Novo Company Limited"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52465",
+      "action": "added",
+      "note": "New listing detected: Valkur LLC"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52466",
+      "action": "added",
+      "note": "New listing detected: Volga Oil Shipping Company"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52467",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company ASFPV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52468",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company Dilmas"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52469",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company MORSKOY STANDARD"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52470",
+      "action": "added",
+      "note": "New listing detected: Moonstone Maritime Corporation"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52471",
+      "action": "added",
+      "note": "New listing detected: Trans KA Tankers Management Company Limited"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52472",
+      "action": "added",
+      "note": "New listing detected: Albatross Shipmanagement LLC-FZ"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52473",
+      "action": "added",
+      "note": "New listing detected: Dreamer Shipmanagement LLC-FZ"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52474",
+      "action": "added",
+      "note": "New listing detected: EMT Gemi İşletmeciliği AS"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52475",
+      "action": "added",
+      "note": "New listing detected: ESEA Venture Shipping Management LLC"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52476",
+      "action": "added",
+      "note": "New listing detected: Global Ship Solutions LLC"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52477",
+      "action": "added",
+      "note": "New listing detected: Glory Shipping HK Limited"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52478",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company KONTUR SPB"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52479",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company Kord-Bunker"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52480",
+      "action": "added",
+      "note": "New listing detected: LLC Morskoy Standart-Bunker"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52481",
+      "action": "added",
+      "note": "New listing detected: OOO Sea Engineering Limited"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52482",
+      "action": "added",
+      "note": "New listing detected: East Gemi İşletmeciliği AS"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52483",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company KORD COMPANY"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52484",
+      "action": "added",
+      "note": "New listing detected: Joint Stock Company Elekond"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52485",
+      "action": "added",
+      "note": "New listing detected: JSC Serpukhov Plant Metallist"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52486",
+      "action": "added",
+      "note": "New listing detected: Foundation for Advanced Studies"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52487",
+      "action": "added",
+      "note": "New listing detected: Rustakt LLC"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52488",
+      "action": "added",
+      "note": "New listing detected: Association League for Assistance to Defence Enterprises"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52489",
+      "action": "added",
+      "note": "New listing detected: Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52490",
+      "action": "added",
+      "note": "New listing detected: LLC IONOS"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52491",
+      "action": "added",
+      "note": "New listing detected: Alacritas Shipping FZE"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52492",
+      "action": "added",
+      "note": "New listing detected: Limited Liability Company GAZPROMNEFT SHIPPING"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-52493",
+      "action": "added",
+      "note": "New listing detected: Mustafa Moin AYASH"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00278",
+      "action": "removed",
+      "note": "No longer present in source lists: AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00279",
+      "action": "removed",
+      "note": "No longer present in source lists: AGROPECUARIA MIRALINDO S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00280",
+      "action": "removed",
+      "note": "No longer present in source lists: GANADERIA EL VERGEL LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00281",
+      "action": "removed",
+      "note": "No longer present in source lists: GANADERIAS BILBAO LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00282",
+      "action": "removed",
+      "note": "No longer present in source lists: INMOBILIARIA EL ESCORIAL LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00283",
+      "action": "removed",
+      "note": "No longer present in source lists: INMOBILIARIA LINARES LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00284",
+      "action": "removed",
+      "note": "No longer present in source lists: INMOBILIARIA PASADENA LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00285",
+      "action": "removed",
+      "note": "No longer present in source lists: INVERSIONES LA QUINTA Y CIA. LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00286",
+      "action": "removed",
+      "note": "No longer present in source lists: LADRILLERA LA CANDELARIA LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00287",
+      "action": "removed",
+      "note": "No longer present in source lists: MONTOYA LUNA E HIJOS Y CIA. S.C.S."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00288",
+      "action": "removed",
+      "note": "No longer present in source lists: ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00289",
+      "action": "removed",
+      "note": "No longer present in source lists: VISCAYA LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00290",
+      "action": "removed",
+      "note": "No longer present in source lists: GOMEZ APONTE, Laura Victoria"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00293",
+      "action": "removed",
+      "note": "No longer present in source lists: HURTADO ROMERO, Jairo Jose"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00296",
+      "action": "removed",
+      "note": "No longer present in source lists: RUIZ CASTANO, Maria Helena"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00319",
+      "action": "removed",
+      "note": "No longer present in source lists: BANANERA AGRICOLA S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00321",
+      "action": "removed",
+      "note": "No longer present in source lists: COMPANIA DE FOMENTO MERCANTIL S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00322",
+      "action": "removed",
+      "note": "No longer present in source lists: CONSTRUCCIONES PROGRESO DEL PUERTO S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00323",
+      "action": "removed",
+      "note": "No longer present in source lists: CREDISA S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00324",
+      "action": "removed",
+      "note": "No longer present in source lists: CRIADERO LA LUISA E.U."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00325",
+      "action": "removed",
+      "note": "No longer present in source lists: DRAGADOS Y MUELLES GAVIOTA LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00328",
+      "action": "removed",
+      "note": "No longer present in source lists: MIRA E.U."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00329",
+      "action": "removed",
+      "note": "No longer present in source lists: OCCIDENTAL DE PAPELES LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00331",
+      "action": "removed",
+      "note": "No longer present in source lists: UNIDAS S.A."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00332",
+      "action": "removed",
+      "note": "No longer present in source lists: TODOBOLSAS Y COLSOBRES"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00354",
+      "action": "removed",
+      "note": "No longer present in source lists: BRDJANIN, Radoslav"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00372",
+      "action": "removed",
+      "note": "No longer present in source lists: HADZIHASANOVIC, Enver"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00420",
+      "action": "removed",
+      "note": "No longer present in source lists: MORINA, Xhavit"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00425",
+      "action": "removed",
+      "note": "No longer present in source lists: NALETILIC, Mladen"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00433",
+      "action": "removed",
+      "note": "No longer present in source lists: PAVKOVIC, Nebojsa"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00474",
+      "action": "removed",
+      "note": "No longer present in source lists: ZARIC, Simo"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00478",
+      "action": "removed",
+      "note": "No longer present in source lists: DIAS DE MENDONCA, Leonardo"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00615",
+      "action": "removed",
+      "note": "No longer present in source lists: KUJUNDZIC, Predrag"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-00997",
+      "action": "removed",
+      "note": "No longer present in source lists: CANO ALZATE, Yolanda Sofia"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01001",
+      "action": "removed",
+      "note": "No longer present in source lists: INVERSIONES MACARNIC PATINO Y CIA S.C.S."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01003",
+      "action": "removed",
+      "note": "No longer present in source lists: GOMEZ MARIN LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01004",
+      "action": "removed",
+      "note": "No longer present in source lists: GAVIOTAS LTDA."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01071",
+      "action": "removed",
+      "note": "No longer present in source lists: AZZA AIR TRANSPORT COMPANY LTD."
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01230",
+      "action": "removed",
+      "note": "No longer present in source lists: BELTRAN LEYVA, Marcos Arturo"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01454",
+      "action": "removed",
+      "note": "No longer present in source lists: CARDENAS GUILLEN, Ezequiel"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01527",
+      "action": "removed",
+      "note": "No longer present in source lists: CONTRERAS NOVOA, Hector"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01536",
+      "action": "removed",
+      "note": "No longer present in source lists: BELTRAN LEYVA, Hector"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01586",
+      "action": "removed",
+      "note": "No longer present in source lists: GUERRERO CASTILLO, Pedro Oliveiro"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01610",
+      "action": "removed",
+      "note": "No longer present in source lists: EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01641",
+      "action": "removed",
+      "note": "No longer present in source lists: PENA MENDOZA, Sergio"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01646",
+      "action": "removed",
+      "note": "No longer present in source lists: CASTREJON PENA, Victor Nazario"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01667",
+      "action": "removed",
+      "note": "No longer present in source lists: REYES ENRIQUEZ, Luis"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01800",
+      "action": "removed",
+      "note": "No longer present in source lists: ALVAREZ ZEPEDA, Alfredo"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01815",
+      "action": "removed",
+      "note": "No longer present in source lists: MOLANO TORRES, Deysi Yamile"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01818",
+      "action": "removed",
+      "note": "No longer present in source lists: DORIA CASTILLO, Danit Dario"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01822",
+      "action": "removed",
+      "note": "No longer present in source lists: INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01856",
+      "action": "removed",
+      "note": "No longer present in source lists: RODRIGUEZ OLIVERA, Miguel"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-01946",
+      "action": "removed",
+      "note": "No longer present in source lists: TORRES FELIX, Manuel"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-02151",
+      "action": "removed",
+      "note": "No longer present in source lists: ABD EL-RAHMAN, Suhayl Salim"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-05204",
+      "action": "removed",
+      "note": "No longer present in source lists: KHURAN"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-06734",
+      "action": "removed",
+      "note": "No longer present in source lists: OQUIST KELLEY, Paul Herbert"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-14433",
+      "action": "removed",
+      "note": "No longer present in source lists: 3NOD DIGITAL HONG KONG LIMITED"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-14753",
+      "action": "removed",
+      "note": "No longer present in source lists: DIVINE POWER"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-16878",
+      "action": "removed",
+      "note": "No longer present in source lists: GLOBAL STAR"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-17343",
+      "action": "removed",
+      "note": "No longer present in source lists: URANUS"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-18118",
+      "action": "removed",
+      "note": "No longer present in source lists: KURDOS"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-18175",
+      "action": "removed",
+      "note": "No longer present in source lists: DIANA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-18303",
+      "action": "removed",
+      "note": "No longer present in source lists: AL DIAB II"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-18412",
+      "action": "removed",
+      "note": "No longer present in source lists: FELICITA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21311",
+      "action": "removed",
+      "note": "No longer present in source lists: Bihona-Hayi"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21610",
+      "action": "removed",
+      "note": "No longer present in source lists: BRAVO THREE"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21712",
+      "action": "removed",
+      "note": "No longer present in source lists: Eugene NKUBITO"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21715",
+      "action": "removed",
+      "note": "No longer present in source lists: Joseph Bahati Musanga"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-38549",
+      "action": "removed",
+      "note": "No longer present in source lists: DISTRIBUIDORA Y COMERCIALIZADORA ATAF"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-13170",
+      "action": "modified",
+      "note": "Record updated: GAZA NOW"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21447",
+      "action": "modified",
+      "note": "Record updated: Sebanyana"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21708",
+      "action": "modified",
+      "note": "Record updated: Bertrand BISIMWA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21713",
+      "action": "modified",
+      "note": "Record updated: Jean-Bosco NZABONIMPA MUPENZI"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21714",
+      "action": "modified",
+      "note": "Record updated: Francis KAMANZI"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21819",
+      "action": "modified",
+      "note": "Record updated: Baz Gran Grif"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-21820",
+      "action": "modified",
+      "note": "Record updated: G-People"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-22029",
+      "action": "modified",
+      "note": "Record updated: Kempes Sanon"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-22120",
+      "action": "modified",
+      "note": "Record updated: Hajji Hamid"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-22121",
+      "action": "modified",
+      "note": "Record updated: ABU OMAR AL SARRAF"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-22131",
+      "action": "modified",
+      "note": "Record updated: HAMIDAH"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-42553",
+      "action": "modified",
+      "note": "Record updated: Charles Sematama"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-48375",
+      "action": "modified",
+      "note": "Record updated: NORD AXIS LTD"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-48377",
+      "action": "modified",
+      "note": "Record updated: Tahir GARAYEV"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-48893",
+      "action": "modified",
+      "note": "Record updated: JSC RESEARCH AND PRODUCTION ENTERPRISE ZVUKOTEKHNIKA"
+    },
+    {
+      "date": "2026-12-08",
+      "entity_id": "mtf-49486",
+      "action": "modified",
+      "note": "Record updated: Oleg Igorevich FISHELEV"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-07",
+  "last_synchronised": "2026-12-08",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Wed, 02 Dec 2026 14:33:19 GMT",
+      "last_updated": "Tue, 08 Dec 2026 14:01:57 GMT",
       "fetched_this_run": true
     },
     {
@@ -28,7 +28,7 @@
       "list_url": "https://webgate.ec.europa.eu/fsd/fsf",
       "license": "EU document reuse policy — CC BY 4.0 (Commission Decision 2011/833/EU); attribution required",
       "code": "EU",
-      "last_updated": "27/11/2026",
+      "last_updated": "07/12/2026",
       "fetched_this_run": true
     }
   ],
@@ -7212,266 +7212,6 @@
       ]
     },
     {
-      "id": "mtf-00278",
-      "type": "entity",
-      "name": "AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7283",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00279",
-      "type": "entity",
-      "name": "AGROPECUARIA MIRALINDO S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7284",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00280",
-      "type": "entity",
-      "name": "GANADERIA EL VERGEL LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7286",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00281",
-      "type": "entity",
-      "name": "GANADERIAS BILBAO LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7287",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00282",
-      "type": "entity",
-      "name": "INMOBILIARIA EL ESCORIAL LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7288",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00283",
-      "type": "entity",
-      "name": "INMOBILIARIA LINARES LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7289",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00284",
-      "type": "entity",
-      "name": "INMOBILIARIA PASADENA LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7290",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00285",
-      "type": "entity",
-      "name": "INVERSIONES LA QUINTA Y CIA. LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7291",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00286",
-      "type": "entity",
-      "name": "LADRILLERA LA CANDELARIA LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7292",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00287",
-      "type": "entity",
-      "name": "MONTOYA LUNA E HIJOS Y CIA. S.C.S.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7293",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00288",
-      "type": "entity",
-      "name": "ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7294",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00289",
-      "type": "entity",
-      "name": "VISCAYA LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7295",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00290",
-      "type": "person",
-      "name": "GOMEZ APONTE, Laura Victoria",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7302",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00291",
       "type": "person",
       "name": "GOMEZ GOMEZ, Viviana",
@@ -7512,26 +7252,6 @@
       ]
     },
     {
-      "id": "mtf-00293",
-      "type": "person",
-      "name": "HURTADO ROMERO, Jairo Jose",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7308",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00294",
       "type": "person",
       "name": "MONTOYA SANCHEZ, Eugenio",
@@ -7567,26 +7287,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7314",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00296",
-      "type": "person",
-      "name": "RUIZ CASTANO, Maria Helena",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7316",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -8167,26 +7867,6 @@
       ]
     },
     {
-      "id": "mtf-00319",
-      "type": "entity",
-      "name": "BANANERA AGRICOLA S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7576",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00320",
       "type": "entity",
       "name": "CIA. MINERA DAPA S.A.",
@@ -8202,106 +7882,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7579",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00321",
-      "type": "entity",
-      "name": "COMPANIA DE FOMENTO MERCANTIL S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7580",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00322",
-      "type": "entity",
-      "name": "CONSTRUCCIONES PROGRESO DEL PUERTO S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7581",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00323",
-      "type": "entity",
-      "name": "CREDISA S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7583",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00324",
-      "type": "entity",
-      "name": "CRIADERO LA LUISA E.U.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7584",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00325",
-      "type": "entity",
-      "name": "DRAGADOS Y MUELLES GAVIOTA LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7585",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -8347,46 +7927,6 @@
       ]
     },
     {
-      "id": "mtf-00328",
-      "type": "entity",
-      "name": "MIRA E.U.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7593",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00329",
-      "type": "entity",
-      "name": "OCCIDENTAL DE PAPELES LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7595",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00330",
       "type": "entity",
       "name": "SERVICIO AEREO DE SANTANDER E.U.",
@@ -8402,46 +7942,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7598",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00331",
-      "type": "entity",
-      "name": "UNIDAS S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7600",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00332",
-      "type": "entity",
-      "name": "TODOBOLSAS Y COLSOBRES",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7631",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -8901,26 +8401,6 @@
       ]
     },
     {
-      "id": "mtf-00354",
-      "type": "person",
-      "name": "BRDJANIN, Radoslav",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7665",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00355",
       "type": "person",
       "name": "BUTKA, Spiro",
@@ -9256,26 +8736,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7687",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00372",
-      "type": "person",
-      "name": "HADZIHASANOVIC, Enver",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7688",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -10221,26 +9681,6 @@
       ]
     },
     {
-      "id": "mtf-00420",
-      "type": "person",
-      "name": "MORINA, Xhavit",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7745",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00421",
       "type": "person",
       "name": "MRDJA, Darko",
@@ -10316,26 +9756,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7752",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00425",
-      "type": "person",
-      "name": "NALETILIC, Mladen",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7753",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -10476,26 +9896,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7765",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00433",
-      "type": "person",
-      "name": "PAVKOVIC, Nebojsa",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7766",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -11301,26 +10701,6 @@
       ]
     },
     {
-      "id": "mtf-00474",
-      "type": "person",
-      "name": "ZARIC, Simo",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7814",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00475",
       "type": "person",
       "name": "ZELEN-KARADZIC, Ljiljana",
@@ -11376,26 +10756,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-7818",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00478",
-      "type": "person",
-      "name": "DIAS DE MENDONCA, Leonardo",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-7819",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -14200,26 +13560,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-8117",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-00615",
-      "type": "person",
-      "name": "KUJUNDZIC, Predrag",
-      "aliases": [],
-      "country": null,
-      "program": "BALKANS",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-8118",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -21409,26 +20749,6 @@
       ]
     },
     {
-      "id": "mtf-00997",
-      "type": "person",
-      "name": "CANO ALZATE, Yolanda Sofia",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-9993",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-00998",
       "type": "person",
       "name": "PATINO RESTREPO, Carlos Arturo",
@@ -21469,26 +20789,6 @@
       ]
     },
     {
-      "id": "mtf-01001",
-      "type": "entity",
-      "name": "INVERSIONES MACARNIC PATINO Y CIA S.C.S.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-10001",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01002",
       "type": "entity",
       "name": "COMERCIALIZADORA DE CAFE DEL OCCIDENTE CODECAFE LTDA.",
@@ -21504,46 +20804,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-10002",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01003",
-      "type": "entity",
-      "name": "GOMEZ MARIN LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-10003",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01004",
-      "type": "entity",
-      "name": "GAVIOTAS LTDA.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNT",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-10004",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -22894,26 +22154,6 @@
           "code": "UK",
           "source_id": "INU0302",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01071",
-      "type": "entity",
-      "name": "AZZA AIR TRANSPORT COMPANY LTD.",
-      "aliases": [],
-      "country": null,
-      "program": "DARFUR",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-10369",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
     },
@@ -26192,26 +25432,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-10898",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01230",
-      "type": "person",
-      "name": "BELTRAN LEYVA, Marcos Arturo",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-10899",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -32572,26 +31792,6 @@
       ]
     },
     {
-      "id": "mtf-01454",
-      "type": "person",
-      "name": "CARDENAS GUILLEN, Ezequiel",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11530",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01455",
       "type": "person",
       "name": "COSTILLA SANCHEZ, Jorge Eduardo",
@@ -33877,26 +33077,6 @@
       ]
     },
     {
-      "id": "mtf-01527",
-      "type": "person",
-      "name": "CONTRERAS NOVOA, Hector",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11700",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01528",
       "type": "entity",
       "name": "ESTETICA CAR WASH S.A. DE C.V.",
@@ -34052,26 +33232,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-11725",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01536",
-      "type": "person",
-      "name": "BELTRAN LEYVA, Hector",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11726",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -34859,26 +34019,6 @@
       ]
     },
     {
-      "id": "mtf-01586",
-      "type": "person",
-      "name": "GUERRERO CASTILLO, Pedro Oliveiro",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11833",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01587",
       "type": "person",
       "name": "GUTIERREZ GARAVITO, Armando",
@@ -35334,26 +34474,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-11867",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01610",
-      "type": "entity",
-      "name": "EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11868",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -35959,26 +35079,6 @@
       ]
     },
     {
-      "id": "mtf-01641",
-      "type": "person",
-      "name": "PENA MENDOZA, Sergio",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11920",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01642",
       "type": "person",
       "name": "RAMIREZ TREVINO, Mario",
@@ -36054,26 +35154,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-11924",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01646",
-      "type": "person",
-      "name": "CASTREJON PENA, Victor Nazario",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11926",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -36474,26 +35554,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-11947",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01667",
-      "type": "person",
-      "name": "REYES ENRIQUEZ, Luis",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-11948",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -39355,26 +38415,6 @@
       ]
     },
     {
-      "id": "mtf-01800",
-      "type": "person",
-      "name": "ALVAREZ ZEPEDA, Alfredo",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-12309",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01801",
       "type": "entity",
       "name": "KOREA DAESONG BANK",
@@ -39690,26 +38730,6 @@
       ]
     },
     {
-      "id": "mtf-01815",
-      "type": "person",
-      "name": "MOLANO TORRES, Deysi Yamile",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-12416",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-01816",
       "type": "person",
       "name": "SANCHEZ REY, German Gonzalo",
@@ -39745,26 +38765,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-12419",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01818",
-      "type": "person",
-      "name": "DORIA CASTILLO, Danit Dario",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-12423",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -39825,26 +38825,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-12437",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01822",
-      "type": "entity",
-      "name": "INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-12440",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -40572,26 +39552,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-12486",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01856",
-      "type": "person",
-      "name": "RODRIGUEZ OLIVERA, Miguel",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-12487",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -43258,26 +42218,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-12750",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-01946",
-      "type": "person",
-      "name": "TORRES FELIX, Manuel",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-12751",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -48028,26 +46968,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-13366",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-02151",
-      "type": "person",
-      "name": "ABD EL-RAHMAN, Suhayl Salim",
-      "aliases": [],
-      "country": null,
-      "program": "SOMALIA",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-13367",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -117663,26 +116583,6 @@
       ]
     },
     {
-      "id": "mtf-05204",
-      "type": "vessel",
-      "name": "KHURAN",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN] [NPWMD] [IFSR",
-      "listing_date": null,
-      "imo": "9032666",
-      "flag": "Togo",
-      "vessel_type": "Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-25355",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-05205",
       "type": "vessel",
       "name": "MIAMI PRIDE",
@@ -148769,26 +147669,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-29669",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-06734",
-      "type": "person",
-      "name": "OQUIST KELLEY, Paul Herbert",
-      "aliases": [],
-      "country": null,
-      "program": "NICARAGUA",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-29670",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -278701,10 +277581,13 @@
       "id": "mtf-13170",
       "type": "entity",
       "name": "GAZA NOW",
-      "aliases": [],
+      "aliases": [
+        "غزة الآن",
+        "Gaza Now"
+      ],
       "country": null,
       "program": "SDGT",
-      "listing_date": null,
+      "listing_date": "2026-11-16",
       "imo": null,
       "flag": "-0-",
       "vessel_type": "-0-",
@@ -278714,6 +277597,11 @@
           "code": "OFAC",
           "source_id": "SDN-47635",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.19700",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602568"
         }
       ]
     },
@@ -304217,26 +303105,6 @@
       ]
     },
     {
-      "id": "mtf-14433",
-      "type": "entity",
-      "name": "3NOD DIGITAL HONG KONG LIMITED",
-      "aliases": [],
-      "country": null,
-      "program": "RUSSIA-EO14024",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-49498",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-14434",
       "type": "entity",
       "name": "BEIJING DEEPCOOL INDUSTRIES CO LTD",
@@ -310633,26 +309501,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-50100",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-14753",
-      "type": "vessel",
-      "name": "DIVINE POWER",
-      "aliases": [],
-      "country": null,
-      "program": "SDGT",
-      "listing_date": null,
-      "imo": "9171357",
-      "flag": "Palau",
-      "vessel_type": "Chemical/Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-50101",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -353778,26 +352626,6 @@
       ]
     },
     {
-      "id": "mtf-16878",
-      "type": "vessel",
-      "name": "GLOBAL STAR",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9164500",
-      "flag": "Panama",
-      "vessel_type": "Chemical/Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-53889",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-16879",
       "type": "vessel",
       "name": "GLOBAL ACE",
@@ -363198,26 +362026,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-54798",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17343",
-      "type": "vessel",
-      "name": "URANUS",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9248485",
-      "flag": "Tanzania",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-54799",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -378726,26 +377534,6 @@
       ]
     },
     {
-      "id": "mtf-18118",
-      "type": "vessel",
-      "name": "KURDOS",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9236731",
-      "flag": "Palau",
-      "vessel_type": "Chemical/Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-56549",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-18119",
       "type": "vessel",
       "name": "KASSIA",
@@ -379861,26 +378649,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-56643",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-18175",
-      "type": "vessel",
-      "name": "DIANA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9255945",
-      "flag": "Jamaica",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-56644",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -382499,26 +381267,6 @@
       ]
     },
     {
-      "id": "mtf-18303",
-      "type": "vessel",
-      "name": "AL DIAB II",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9053816",
-      "flag": "Palau",
-      "vessel_type": "LPG Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-56839",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-18304",
       "type": "entity",
       "name": "ODYSSEY MARINE INC.",
@@ -384694,26 +383442,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-57015",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-18412",
-      "type": "vessel",
-      "name": "FELICITA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9167162",
-      "flag": "Comoros",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-57016",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -407223,26 +405951,6 @@
       ]
     },
     {
-      "id": "mtf-38549",
-      "type": "entity",
-      "name": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
-      "aliases": [],
-      "country": null,
-      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-58739",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-38550",
       "type": "entity",
       "name": "PUBLICIDAD E IMAGEN INTEGRAL ENLA-C, S. DE R.L. DE C.V.",
@@ -411638,6 +410346,706 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59253",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52316",
+      "type": "entity",
+      "name": "SAPPHIRE MARITIME LTD",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59310",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52317",
+      "type": "person",
+      "name": "IVANOV, Mykhailo",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59311",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52318",
+      "type": "vessel",
+      "name": "HAO FAN",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": "9258167",
+      "flag": "Nicaragua",
+      "vessel_type": "Crude Oil Tanker",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59312",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52319",
+      "type": "entity",
+      "name": "POWERFUL SUPER LIMITED",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59314",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52320",
+      "type": "entity",
+      "name": "ZINGER SHIPPING LLC FZ",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59315",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52321",
+      "type": "vessel",
+      "name": "SALUTE LEGEND",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": "9174622",
+      "flag": "Hong Kong",
+      "vessel_type": "Chemical/Oil Tanker",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59316",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52322",
+      "type": "entity",
+      "name": "ALLIED CHARTERING S.A.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [IFSR",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59317",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52323",
+      "type": "person",
+      "name": "KUZNETSOV, Oleksii",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59318",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52324",
+      "type": "person",
+      "name": "ROMANOVSCAIA, Ludmila",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59322",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52325",
+      "type": "entity",
+      "name": "MRK SHIPMANAGEMENT SRL",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59325",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52326",
+      "type": "person",
+      "name": "BARANSKYI, Viktor",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59326",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52327",
+      "type": "entity",
+      "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59328",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52328",
+      "type": "person",
+      "name": "STERGIOPOULOS, Alexandros",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59329",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52329",
+      "type": "entity",
+      "name": "ZOLOS SHIPPING SRL",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59330",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52330",
+      "type": "person",
+      "name": "SAMSON, Alina",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59332",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52331",
+      "type": "entity",
+      "name": "OCEAN WIND SHIPPING LTD",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59334",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52332",
+      "type": "person",
+      "name": "FLOURIS, Ioannis",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59335",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52333",
+      "type": "person",
+      "name": "HAMED, Karim Mohamed Osman",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59338",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52334",
+      "type": "person",
+      "name": "CHRISTOFORIDI, Labrini",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59339",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52335",
+      "type": "entity",
+      "name": "ARADAS ENERGY FZCO",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59340",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52336",
+      "type": "entity",
+      "name": "AMSTRAD MARITIME LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59341",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52337",
+      "type": "person",
+      "name": "IALAIA, Ariadne",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59342",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52338",
+      "type": "entity",
+      "name": "DOMINION SHIP SERVICES LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59343",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52339",
+      "type": "entity",
+      "name": "EVERLOADING LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59344",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52340",
+      "type": "entity",
+      "name": "OLIMA SHIP SERVICES LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59345",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52341",
+      "type": "person",
+      "name": "AVERIN, Kirill Vladimirovich",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59346",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52342",
+      "type": "entity",
+      "name": "PORTO SHIPPING LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59347",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52343",
+      "type": "entity",
+      "name": "PROGRESSIVE TANKERS LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59348",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52344",
+      "type": "entity",
+      "name": "SELMA SHIPPING LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59350",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52345",
+      "type": "entity",
+      "name": "NAEMA TRADING LP",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59351",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52346",
+      "type": "entity",
+      "name": "VICTORIA SHIPPING VENTURES LLC FZ",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59354",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52347",
+      "type": "entity",
+      "name": "AMSTRAD MARITIME CO., LIMITED",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59355",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52348",
+      "type": "entity",
+      "name": "SYNC SOLUTION, SRL",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13902",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59356",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52349",
+      "type": "entity",
+      "name": "BUREVESTMARIN LLC",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59357",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52350",
+      "type": "entity",
+      "name": "LAKAN PRISON",
+      "aliases": [],
+      "country": null,
+      "program": "CAATSA - IRAN",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59359",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -514430,7 +513838,7 @@
         {
           "code": "EU",
           "source_id": "EU.14253.40",
-          "list_url": "https://press.un.org/en/2026/sc16324.doc.htm"
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600819"
         }
       ]
     },
@@ -589726,26 +589134,6 @@
       "id": "mtf-42553",
       "type": "entity",
       "name": "Charles Sematama",
-      "aliases": [],
-      "country": null,
-      "program": "The Democratic Republic of the Congo (Sanctions) (EU Exit) Regulations 2019",
-      "listing_date": "17/07/2026",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "UK",
-          "source_id": "DRC0078",
-          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
-        }
-      ]
-    },
-    {
-      "id": "mtf-21447",
-      "type": "entity",
-      "name": "Sebanyana",
       "aliases": [
         "Charles SEMATAMA"
       ],
@@ -589764,8 +589152,28 @@
         },
         {
           "code": "EU",
-          "source_id": "EU.10614.53",
+          "source_id": "EU.19693",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
+        }
+      ]
+    },
+    {
+      "id": "mtf-21447",
+      "type": "entity",
+      "name": "Sebanyana",
+      "aliases": [],
+      "country": null,
+      "program": "The Democratic Republic of the Congo (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "17/07/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "DRC0078",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
     },
@@ -610061,7 +609469,7 @@
         {
           "code": "EU",
           "source_id": "EU.13343.92",
-          "list_url": "https://press.un.org/en/2025/sc16113.doc.htm"
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502443"
         }
       ]
     },
@@ -610170,7 +609578,7 @@
         {
           "code": "EU",
           "source_id": "EU.13342.93",
-          "list_url": "https://press.un.org/en/2025/sc16113.doc.htm"
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502443"
         }
       ]
     },
@@ -610295,7 +609703,7 @@
         {
           "code": "EU",
           "source_id": "EU.13853.9",
-          "list_url": "https://docs.un.org/en/S/RES/2794(2025)"
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502567"
         }
       ]
     },
@@ -821951,19 +821359,31 @@
       "id": "mtf-48375",
       "type": "entity",
       "name": "NORD AXIS LTD",
-      "aliases": [],
-      "country": null,
+      "aliases": [
+        "Nord Axis Ltd"
+      ],
+      "country": "CHINA",
       "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
       "listing_date": "09/05/2025",
       "imo": null,
       "flag": null,
       "vessel_type": null,
-      "identifiers": [],
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "14748199 (regnumber-Registration Number) (Place of registration: Hong Kong, People’s Republic of China.. Date of registration: December 2022.)"
+        }
+      ],
       "sources": [
         {
           "code": "UK",
           "source_id": "RUS2541",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.19643",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
     },
@@ -821991,8 +821411,10 @@
       "id": "mtf-48377",
       "type": "entity",
       "name": "Tahir GARAYEV",
-      "aliases": [],
-      "country": null,
+      "aliases": [
+        "Takhir Harayev"
+      ],
+      "country": "SWITZERLAND",
       "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
       "listing_date": "09/05/2025",
       "imo": null,
@@ -822004,6 +821426,11 @@
           "code": "UK",
           "source_id": "RUS2543",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.19648",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
     },
@@ -833459,19 +832886,39 @@
       "id": "mtf-48893",
       "type": "entity",
       "name": "JSC RESEARCH AND PRODUCTION ENTERPRISE ZVUKOTEKHNIKA",
-      "aliases": [],
-      "country": null,
+      "aliases": [
+        "JSC NPP Zvukotekhnika",
+        "JSC NPP Zvukotechnika",
+        "Акционерное Общество Научно-Производственное Предприятие Звукотехника",
+        "АО НПП Звукотехника",
+        "JSC Research and Production Enterprise Zvukotekhnika"
+      ],
+      "country": "RUSSIAN FEDERATION",
       "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
       "listing_date": "12/09/2025",
       "imo": null,
       "flag": null,
       "vessel_type": null,
-      "identifiers": [],
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "3307011706 (taxid-Tax identification number) (Place of registration: Russian Federation.  Date of registration: 28.6.2002.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "333401001 (taxid-Tax identification number)"
+        }
+      ],
       "sources": [
         {
           "code": "UK",
           "source_id": "RUS2948",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.19635",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
     },
@@ -849459,7 +848906,12 @@
       "imo": null,
       "flag": null,
       "vessel_type": null,
-      "identifiers": [],
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "668501138190 (taxid-Tax identification number)"
+        }
+      ],
       "sources": [
         {
           "code": "UK",
@@ -849520,6 +848972,11 @@
           "code": "UK",
           "source_id": "RUS3411",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.19627",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
     },
@@ -981700,12 +981157,10 @@
       ]
     },
     {
-      "id": "mtf-21311",
+      "id": "mtf-52351",
       "type": "person",
-      "name": "Bihona-Hayi",
-      "aliases": [
-        "Justin BITAKWIRA"
-      ],
+      "name": "Justin BITAKWIRA",
+      "aliases": [],
       "country": null,
       "program": "COD",
       "listing_date": "2022-12-08",
@@ -981716,8 +981171,8 @@
       "sources": [
         {
           "code": "EU",
-          "source_id": "EU.9134.84",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202302771"
+          "source_id": "EU.19692",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
         }
       ]
     },
@@ -1019882,14 +1019337,10 @@
       ]
     },
     {
-      "id": "mtf-21610",
+      "id": "mtf-52352",
       "type": "person",
-      "name": "BRAVO THREE",
-      "aliases": [
-        "Justin Gacheri MUSANGA",
-        "Gaceri MUSANGA",
-        "CS BRAVO SIERRA"
-      ],
+      "name": "Justin Gacheri MUSANGA",
+      "aliases": [],
       "country": null,
       "program": "COD",
       "listing_date": "2024-07-26",
@@ -1019900,7 +1019351,7 @@
       "sources": [
         {
           "code": "EU",
-          "source_id": "EU.12063.15",
+          "source_id": "EU.19696",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
         }
       ]
@@ -1028353,8 +1027804,8 @@
       "sources": [
         {
           "code": "EU",
-          "source_id": "EU.12852.22",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500509"
+          "source_id": "EU.19694",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
         }
       ]
     },
@@ -1028423,31 +1027874,9 @@
       ]
     },
     {
-      "id": "mtf-21712",
+      "id": "mtf-52353",
       "type": "person",
-      "name": "Eugene NKUBITO",
-      "aliases": [
-        "Eugène Nkubito"
-      ],
-      "country": null,
-      "program": "COD",
-      "listing_date": "2025-03-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.12857.17",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500509"
-        }
-      ]
-    },
-    {
-      "id": "mtf-21713",
-      "type": "person",
-      "name": "Jean-Bosco  NZABONIMPA MUPENZI",
+      "name": "Eugène NKUBITO",
       "aliases": [],
       "country": null,
       "program": "COD",
@@ -1028459,7 +1027888,27 @@
       "sources": [
         {
           "code": "EU",
-          "source_id": "EU.12859.15",
+          "source_id": "EU.19695",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
+        }
+      ]
+    },
+    {
+      "id": "mtf-21713",
+      "type": "person",
+      "name": "Jean-Bosco NZABONIMPA MUPENZI",
+      "aliases": [],
+      "country": null,
+      "program": "COD",
+      "listing_date": "2025-03-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19697",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
         }
       ]
@@ -1028479,22 +1027928,16 @@
       "sources": [
         {
           "code": "EU",
-          "source_id": "EU.12860.90",
+          "source_id": "EU.19698",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
         }
       ]
     },
     {
-      "id": "mtf-21715",
+      "id": "mtf-52354",
       "type": "person",
-      "name": "Joseph Bahati Musanga",
-      "aliases": [
-        "Colonel  Bahati Musanga",
-        "Colonel Erasto",
-        "Bahati Erasto",
-        "Erasto",
-        "Joseph MUSANGA  BAHATI"
-      ],
+      "name": "Joseph MUSANGA BAHATI",
+      "aliases": [],
       "country": null,
       "program": "COD",
       "listing_date": "2025-03-17",
@@ -1028505,8 +1027948,8 @@
       "sources": [
         {
           "code": "EU",
-          "source_id": "EU.12861.89",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500509"
+          "source_id": "EU.19691",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502508"
         }
       ]
     },
@@ -1045595,7 +1045038,7 @@
         "Sami Jasim Muhammad Jaata Al-Jaburi"
       ],
       "country": "IRAQ",
-      "program": "UNLI",
+      "program": "TAQA",
       "listing_date": "2026-03-26",
       "imo": null,
       "flag": null,
@@ -1045614,7 +1045057,7 @@
         {
           "code": "EU",
           "source_id": "EU.14252.41",
-          "list_url": "https://press.un.org/en/2026/sc16323.doc.htm"
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600819"
         }
       ]
     },
@@ -1046024,7 +1045467,7 @@
         "HAMIDAH NABAGALA"
       ],
       "country": "CONGO, Democratic Republic of (was Zaire)",
-      "program": "UNLI",
+      "program": "TAQA",
       "listing_date": "2026-03-30",
       "imo": null,
       "flag": null,
@@ -1046039,7 +1045482,7 @@
         {
           "code": "EU",
           "source_id": "EU.14280.47",
-          "list_url": "https://press.un.org/en/2026/sc16325.doc.htm"
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601812"
         }
       ]
     },
@@ -1055966,6 +1055409,1741 @@
       ]
     },
     {
+      "id": "mtf-52355",
+      "type": "person",
+      "name": "Oksana Viktorovna VYUNIK",
+      "aliases": [
+        "Оксана Викторовна ВЬЮНИК"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16642",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52356",
+      "type": "person",
+      "name": "Oksana Gennadyevna DOBROREZ",
+      "aliases": [
+        "Оксана Геннадьевна ДОБРОРЕЗ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16643",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52357",
+      "type": "person",
+      "name": "Alexandr Sergeevich GRIDENKO",
+      "aliases": [
+        "Александр Сергеевич ГРИДЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16644",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52358",
+      "type": "person",
+      "name": "Aleksandr Gennadyevich KOMBAROV",
+      "aliases": [
+        "Александр Геннадьевич КОМБАРОВ",
+        "Aleksandr Gaennadyevich KOMBAROV"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16645",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52359",
+      "type": "person",
+      "name": "Anatoly Mkanovich AVIDZBA",
+      "aliases": [
+        "Анатолий Мканович АВИДЗБА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16646",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52360",
+      "type": "person",
+      "name": "Andrei Aleksandrovich KOSITCHENKOV",
+      "aliases": [],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16647",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52361",
+      "type": "person",
+      "name": "Andrey Anatolyevich KOVGANKO",
+      "aliases": [
+        "Андрей Анатольевич КОВГАНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16648",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52362",
+      "type": "person",
+      "name": "Anna Igorevna EREMENKO",
+      "aliases": [
+        "Анна Игоревна ЕРЕМЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16649",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52363",
+      "type": "person",
+      "name": "Sergei Sergeevich DOBROVOLSKY",
+      "aliases": [
+        "Сергей Сергеевич ДОБРОВОЛЬСКИЙ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16650",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52364",
+      "type": "person",
+      "name": "Roman Alexandrovich CHESTNY",
+      "aliases": [
+        "Роман Александрович ЧЕСТНЫЙ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16651",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52365",
+      "type": "person",
+      "name": "Andrey Andreevich BONDARENKO",
+      "aliases": [
+        "Андрей Андреевич БОНДАРЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16652",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52366",
+      "type": "person",
+      "name": "Polina Igorevna TSVETKOVA",
+      "aliases": [
+        "Полина Игоревна ЦВЕТКОВА",
+        "Поліна Iгорівна ЦВЄТКОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "773613373917 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16653",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52367",
+      "type": "person",
+      "name": "Petr Vladimirovich PYATIBRATOV",
+      "aliases": [
+        "Pyotr Vladimirovich PYATIBRATOV",
+        "Петр Владимирович ПЯТИБРАТОВ",
+        "Пётр Владимирович ПЯТИБРАТОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16654",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52368",
+      "type": "person",
+      "name": "Taras Sergeyevich GENOV",
+      "aliases": [
+        "Taras Sergeevich GENOV",
+        "Тарас Сергеевич ГЕНОВ",
+        "Тарас Сергійович ГЕНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16655",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52369",
+      "type": "person",
+      "name": "Svetlana Vasilievna ZAPOROZHSKAYA",
+      "aliases": [
+        "Светлана Васильевна ЗАПОРОЖСКАЯ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "91023839355509 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16656",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52370",
+      "type": "person",
+      "name": "Aleksandr Nikoaevich BEBESHKO",
+      "aliases": [
+        "Александр Николаевич БЕБЕШКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16657",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52371",
+      "type": "person",
+      "name": "Serhiy Hennadiyovych ARBUZOV",
+      "aliases": [
+        "Sergey Gennadyievich ARBUZOV",
+        "Сергей Геннадьевич АРБУЗОВ",
+        "Сергій Геннадійович АРБУЗОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16658",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52372",
+      "type": "person",
+      "name": "Sergey Yuryevich BEZPYATOV",
+      "aliases": [
+        "Sergei Yuryevich BEZPYATOV",
+        "Serhiy Yuryevich BEZPYATOV",
+        "Сергей Юрьевич БЕЗПЯТОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16659",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52373",
+      "type": "person",
+      "name": "Sergey Vasilievich BOGATYRENKO",
+      "aliases": [
+        "Sergei Vasilievich BOGATYRENKO",
+        "Сергей Васильевич БОГАТЫРЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16660",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52374",
+      "type": "person",
+      "name": "Darya Vitalyevna KRIVOPALOVA",
+      "aliases": [
+        "Дарья Витальевна КРИВОПАЛОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16661",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52375",
+      "type": "person",
+      "name": "Anton Igorevich STAROSTIN",
+      "aliases": [
+        "Антон Игоревич СТАРОСТИН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16662",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52376",
+      "type": "person",
+      "name": "Yuriy Ivanovich KOVALEV",
+      "aliases": [
+        "Юрий Иванович КОВАЛЕВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16663",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52377",
+      "type": "person",
+      "name": "Viktor Viktorovich NIKOLAENKO",
+      "aliases": [
+        "Виктор Викторович НИКОЛАЕНКО",
+        "Віктор Вікторович НIКОЛАЄНКО",
+        "Вiктор Вiкторович НIКОЛАЄНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16664",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52378",
+      "type": "person",
+      "name": "Aleksandr Pavlovich BARANOV",
+      "aliases": [
+        "Александр Павлович БАРАНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16665",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52379",
+      "type": "person",
+      "name": "Aleksandr Vladimirovich BUYANOV",
+      "aliases": [
+        "Александр Владимирович БУЯНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16666",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52380",
+      "type": "person",
+      "name": "Alyona Valeryevna BULGAKOVA",
+      "aliases": [
+        "Алёна Валерьевна БУЛГАКОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16668",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52381",
+      "type": "person",
+      "name": "Anatoly Vladimirovich SYSOYEV",
+      "aliases": [
+        "Анатолий Владимирович СЫСОЕВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16669",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52382",
+      "type": "person",
+      "name": "Andrei Nikolaevich SHEKUN",
+      "aliases": [
+        "Андрей Николаевич ШЕКУН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16670",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52383",
+      "type": "person",
+      "name": "Pyotr Nikolaevich DANILIN",
+      "aliases": [
+        "Пётр Николаевич ДАНИЛИН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16671",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52384",
+      "type": "person",
+      "name": "Sergei Anatolyevich AGEEV",
+      "aliases": [
+        "Сергей Анатольевич АГЕЕВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16672",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52385",
+      "type": "person",
+      "name": "Vasilina Vasilyevna KULIYEVA",
+      "aliases": [
+        "Василина Васильевна КУЛИЕВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16673",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52386",
+      "type": "person",
+      "name": "Vladislav Vladimirovich ZHUKOV",
+      "aliases": [
+        "Владислав Владимирович ЖУКОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16674",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52387",
+      "type": "person",
+      "name": "Aleksei Nikolaevich TIKHOMIROV",
+      "aliases": [
+        "Алексей Николаевич ТИХОМИРОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16675",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52388",
+      "type": "person",
+      "name": "Andrei Petrovich KRAMAR",
+      "aliases": [
+        "Андрей Петрович КРАМАР"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16676",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52389",
+      "type": "person",
+      "name": "Andrei Vladimirovich BOROVSKIKH",
+      "aliases": [
+        "Андрей Владимирович БОРОВСКИХ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16677",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52390",
+      "type": "person",
+      "name": "Artur Vadimovich MAKIENKO",
+      "aliases": [
+        "Артур Вадимович МАКИЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16678",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52391",
+      "type": "person",
+      "name": "Artyom Aleksandrovich GORDIENKO",
+      "aliases": [
+        "Артём Александрович ГОРДИЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16679",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52392",
+      "type": "person",
+      "name": "Daniil Sergeevich SHUPENYA",
+      "aliases": [
+        "Даниил Сергеевич ШУПЕНЯ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16680",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52393",
+      "type": "person",
+      "name": "Georgii Konstantinovich SELEZNYOV",
+      "aliases": [
+        "Георгий Константинович СЕЛЕЗНЁВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16681",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52394",
+      "type": "person",
+      "name": "Irina Yulyevna KUKSENKOVA (born SOKIRKO)",
+      "aliases": [
+        "Ирина Юлиевна КУКСЕНКОВА, born СОКИРКО",
+        "Iрина Юліївна КУКСЕНКОВА born СОКИРКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16682",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52395",
+      "type": "person",
+      "name": "Dmitrii Aleksandrovich VASILIKHIN",
+      "aliases": [
+        "Дмитрий Александрович ВАСИЛИХИН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16683",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52396",
+      "type": "person",
+      "name": "Yurii Yuryevich YURYEV",
+      "aliases": [
+        "Юрий Юрьевич ЮРЬЕВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16684",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52397",
+      "type": "person",
+      "name": "Yurii Yuryevich NESTERENKO",
+      "aliases": [
+        "Юрий Юрьевич НЕСТЕРЕНКО",
+        "Юрій Юрійович НЕСТЄРЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16685",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52398",
+      "type": "person",
+      "name": "Yurii Petrovich ONISHCHUK",
+      "aliases": [
+        "Юрий Петрович ОНИЩУК",
+        "Юрій Петрович ОНИЩУК"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16686",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52399",
+      "type": "person",
+      "name": "Yelena Leonidovna DMITRUK",
+      "aliases": [
+        "Елена Леонидовна ДМИТРУК",
+        "Олена Леонідівна ДМИТРУК"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16687",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52400",
+      "type": "person",
+      "name": "Yanina Petrovna PAVLENKO",
+      "aliases": [
+        "Янина Петровна ПАВЛЕНКО",
+        "Яніна Петрівна ПАВЛЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16688",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52401",
+      "type": "person",
+      "name": "Vladimir Viktorovich ZHUK",
+      "aliases": [
+        "Владимир Викторович ЖУК"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16689",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52402",
+      "type": "person",
+      "name": "Denis Evgenyevich KARAYANI",
+      "aliases": [
+        "Денис Евгеньевич КАРАЯНИ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16690",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52403",
+      "type": "person",
+      "name": "Galina Aleksandrovna DUBROVA",
+      "aliases": [
+        "Галина Александровна ДУБРОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16691",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52404",
+      "type": "person",
+      "name": "Gennadii Viktorovich TARAKANOV",
+      "aliases": [
+        "Геннадий Викторович ТАРАКАНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16692",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52405",
+      "type": "person",
+      "name": "Gennadii Vladimirovich KOVALENKO",
+      "aliases": [
+        "Геннадий Владимирович КОВАЛЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16693",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52406",
+      "type": "person",
+      "name": "Vadim Vladimirovich KOLESNIK",
+      "aliases": [
+        "Вадим Владимирович КОЛЕСНИК",
+        "Вадим Володимирович КОЛЕСНИК"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16694",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52407",
+      "type": "person",
+      "name": "Taymuraz Magometovich MALKAROV",
+      "aliases": [
+        "Таймураз Магометович МАЛКАРОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16695",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52408",
+      "type": "person",
+      "name": "Svetlana Nikolaevna SHABELNIKOVA",
+      "aliases": [
+        "Светлана Николаевна ШАБЕЛЬНИКОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16696",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52409",
+      "type": "person",
+      "name": "Sergei Nikolaevich ZINOVYEV",
+      "aliases": [
+        "Сергей Николаевич ЗИНОВЬЕВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16697",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52410",
+      "type": "person",
+      "name": "Sergei Valerievich MAKAROV",
+      "aliases": [
+        "Сергей Валериевич МАКАРОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16698",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52411",
+      "type": "person",
+      "name": "Sergei Leonidovich BARYBIN",
+      "aliases": [
+        "Сергей Леонидович БАРЫБИН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16699",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52412",
+      "type": "person",
+      "name": "Sergei Alekandrovich YEROPUTOV",
+      "aliases": [
+        "Сергей Александрович ЕРОПУТОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "616210460223 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16700",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52413",
+      "type": "person",
+      "name": "Sergei Aleksandrovich BELOKOPYTOV",
+      "aliases": [
+        "Сергей Александрович БЕЛОКОПЫТОВ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16701",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52414",
+      "type": "person",
+      "name": "Roman Anatolyevich YUKHNENKO",
+      "aliases": [
+        "Роман Анатольевич ЮХНЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16702",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52415",
+      "type": "person",
+      "name": "Ramil Linarovich ZAMALETDINOV",
+      "aliases": [
+        "Рамиль Линарович ЗАМАЛЕТДИНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16703",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52416",
+      "type": "person",
+      "name": "Pyotr Vladimirovich VAKULENKO",
+      "aliases": [
+        "Пётр Владимирович ВАКУЛЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "9102004547 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16704",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52417",
+      "type": "person",
+      "name": "Olga Mikhailovna PANOVA",
+      "aliases": [
+        "Ольга Михайловна ПАНОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16705",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52418",
+      "type": "person",
+      "name": "Vladimir Alekseevich BRAKOVENKO",
+      "aliases": [
+        "Владимир Алексеевич БРАКОВЕНКО",
+        "Володимир Олексійович БРАКОВЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16706",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52419",
+      "type": "person",
+      "name": "Vitalii Viktorovich NARIZHNY",
+      "aliases": [
+        "Виталий Викторович НАРИЖНЫЙ",
+        "Віталій Вікторович НАРIЖНИЙ",
+        "Вiталiй Вiкторович НАРIЖНИЙ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16708",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52420",
+      "type": "person",
+      "name": "Maksim Yuryevich KABANOV",
+      "aliases": [
+        "Максим Юрьевич КАБАНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16713",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52421",
+      "type": "person",
+      "name": "Kseniya Sergeevna KISELEVA",
+      "aliases": [
+        "Ксения Сергеевна КИСЕЛЕВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16717",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52422",
+      "type": "person",
+      "name": "Kirill Alekseevich PEROV",
+      "aliases": [
+        "Кирилл Алексеевич ПЕРОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16720",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52423",
+      "type": "person",
+      "name": "Ivan Vladimirovich SHUMAKOV",
+      "aliases": [
+        "Иван Владимирович ШУМАКОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16723",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52424",
+      "type": "person",
+      "name": "Ivan Petrovich PAVLICHENKO",
+      "aliases": [
+        "Иван Петрович ПАВЛИЧЕНКО",
+        "Iван Петрович ПАВЛIЧЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16727",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52425",
+      "type": "person",
+      "name": "Oleg Aleksandrovich SLYUSARENKO",
+      "aliases": [
+        "Олег Александрович СЛЮСАРЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16730",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52426",
+      "type": "person",
+      "name": "Oleg Viktorovich NOVITSKY",
+      "aliases": [
+        "Олег Викторович НОВИЦКИЙ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16742",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52427",
+      "type": "person",
+      "name": "Aleksandr Vladimirovich TUROV",
+      "aliases": [
+        "Александр Владимирович ТУРОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16743",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52428",
+      "type": "person",
+      "name": "Igor Grigoryevich SHCHEPELIN",
+      "aliases": [
+        "Игорь Григорьевич ЩЕПЕЛИН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16745",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52429",
+      "type": "person",
+      "name": "Nikolai Olegovich SYTOV",
+      "aliases": [
+        "Николай Олегович СЫТОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16791",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52430",
+      "type": "person",
+      "name": "Nikolai Georgievich POPOV",
+      "aliases": [
+        "Николай Георгиевич ПОПОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16792",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52431",
+      "type": "person",
+      "name": "Nikolai Aleksandrovich NOVIKOV",
+      "aliases": [
+        "Николай Александрович НОВИКОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-10-12",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.16793",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602292"
+        }
+      ]
+    },
+    {
       "id": "mtf-25604",
       "type": "entity",
       "name": "ОБ УЗТМ-КАРТЭКС",
@@ -1056235,6 +1057413,31 @@
       ]
     },
     {
+      "id": "mtf-52432",
+      "type": "entity",
+      "name": "NoName05716",
+      "aliases": [
+        "NoName057",
+        "Nnm05716",
+        "05716nnm",
+        "NoName057(16)"
+      ],
+      "country": null,
+      "program": "CYB",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17630.8",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602550"
+        }
+      ]
+    },
+    {
       "id": "mtf-52272",
       "type": "entity",
       "name": "УЗТМ",
@@ -1056261,6 +1057464,1694 @@
           "code": "EU",
           "source_id": "EU.17631.7",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52433",
+      "type": "person",
+      "name": "5 Segond",
+      "aliases": [],
+      "country": "HAITI",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17649",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52434",
+      "type": "person",
+      "name": "400 Mawozo",
+      "aliases": [],
+      "country": "HAITI",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17650",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52435",
+      "type": "person",
+      "name": "Gran Ravine",
+      "aliases": [],
+      "country": "HAITI",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17651",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52436",
+      "type": "person",
+      "name": "Krazé Baryè",
+      "aliases": [],
+      "country": "HAITI",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17652",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52437",
+      "type": "person",
+      "name": "Joint Stock Company ABS ZEIM Automation",
+      "aliases": [
+        "JSC ABS ZEIM Automation",
+        "Акционерное общество АБС ЗЭИМ Автоматизация"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "2128006240 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 12.8.1992.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "1022101130314 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17657",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52438",
+      "type": "person",
+      "name": "Open Joint Stock Company All-Russian Scientific Research, Design and Technological Institute of Relay Construction with pilot production",
+      "aliases": [
+        "JSC VNIIR",
+        "Открытое акционерное общество Всероссийский научно-исследовательский, проектно-конструкторский и технологический институт релестроения с опытным производством",
+        "АО Вниир"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "2128001516 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 19.6.1996.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1022101131580 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17658",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52439",
+      "type": "person",
+      "name": "Irina Vladimirovna KHARISOVA",
+      "aliases": [
+        "Ирина Владимировна ХАРИСОВА"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "771412568133 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17659",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52440",
+      "type": "person",
+      "name": "Limited Liability Company Asset Automation",
+      "aliases": [
+        "LLC Asset Automation",
+        "LLC Scientific and Production Enterprise ABS Electro",
+        "LLC NPP ABS Electro",
+        "ABS Electro Group",
+        "Общество с ограниченной ответственностью Эссет Автоматизация"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "2130102938 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 27.4.2012.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1122130005502 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17660",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52441",
+      "type": "person",
+      "name": "Joint Stock Company Sokol Asset",
+      "aliases": [
+        "JSC Sokol Asset",
+        "JSC Sokol Essets",
+        "Акционерное общество Сокол Эссет"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "9710112971 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 11.4.2023.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1237700271423 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17661",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52442",
+      "type": "person",
+      "name": "Limited Liability Company Asset Electro",
+      "aliases": [
+        "LLC Asset Electro",
+        "LLC Esset Electro",
+        "LLC NPP ABS Electro",
+        "Общество с ограниченной ответственностью Эссет Электро"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7710911530 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 23.4.2012)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1127746315762 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.17662",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52443",
+      "type": "person",
+      "name": "Pavel NIKITIN",
+      "aliases": [],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19628",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52444",
+      "type": "person",
+      "name": "Oleg Nikolaevich YEVTUSHENKO",
+      "aliases": [
+        "Олег Николаевич ЕВТУШЕНКО"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19629",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52445",
+      "type": "person",
+      "name": "LLC Izovac",
+      "aliases": [
+        "ТАА Iзавак",
+        "ООО Изовак"
+      ],
+      "country": "BELARUS",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "100133538 (regnumber-Registration Number) (Place of registration: Republic of Belarus. Date of registration: 25.2.1992.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19630",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52446",
+      "type": "person",
+      "name": "LLC Engineering Group",
+      "aliases": [
+        "Inzhiniring Grupp OOO",
+        "OOO Izovak Engineering",
+        "ООО Инжиниринг Групп"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7708387990 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 16.9.2020.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1207700340759 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "770401001 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19631",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52447",
+      "type": "person",
+      "name": "JSC Research Institute of Technical Systems Sinvent",
+      "aliases": [
+        "JSC Research Institute of Transport Systems Sinvent",
+        "JSC Scientific Research Institute of Technical Systems Synvent",
+        "NIITS Sinvent",
+        "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
+        "АО НИИТС Синвент"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7806016672 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 21.2.1994.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "781001001 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19632",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52448",
+      "type": "person",
+      "name": "ERA Military Innovation Technopolis",
+      "aliases": [
+        "FGAU VIT ERA",
+        "VIT ERA FSAI",
+        "Военный Инновационный Техноролис ЭРА",
+        "Техноролис ЭРА",
+        "ФГАУ ВИТ ЭРА"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "2539025440 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 22.1.2003)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1032502119715 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "230101001 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19633",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52449",
+      "type": "person",
+      "name": "JSC Lavochkin Research and Production Association",
+      "aliases": [
+        "Joint Stock Company Research and Production Association Named After S.A. Lavochkina",
+        "JSC NPO LAVOCHKINA",
+        "NPO Lavochkin",
+        "Lavochkin Association",
+        "Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина",
+        "АО НПО ЛАВОЧКИНА",
+        "Ассоциация Лавочкина"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "5047196566 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 5.4.2017.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1175029009363 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19634",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52450",
+      "type": "person",
+      "name": "Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+      "aliases": [
+        "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+        "FGUP 18 TsNII MO RF",
+        "FSUE 18 Central Research Institute",
+        "Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации",
+        "ФГУП 18 ЦНИИ МО РФ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7720090314 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 8.8.1934; 30.1.2003.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "772001001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1037700091736 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19636",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52451",
+      "type": "person",
+      "name": "CJSC Gefest and T",
+      "aliases": [
+        "CJSC GEFEST I T",
+        "ЗАО Гефест и Т"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "5013013165 (taxid-Tax identification number) (Date of registration: 3.3.1992. Place of registration: Russian Federation.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "504001001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1025001628630 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19637",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52452",
+      "type": "person",
+      "name": "JSC Research Institute of Precision Instruments NII TP",
+      "aliases": [
+        "АО НИИ ТП"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19638",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52453",
+      "type": "person",
+      "name": "Xinxiang Richful Lubricant Additive Company",
+      "aliases": [
+        "Xinxiang Ruifeng New Materials Co., Ltd",
+        "瑞丰新材"
+      ],
+      "country": "CHINA",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19639",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52454",
+      "type": "person",
+      "name": "Limited Liability Company Izhevsk Aviation Plant",
+      "aliases": [
+        "LLC Izhevsk Aviation Plant",
+        "LLC IAZ",
+        "LLC Izhevsk Aircraft Plant",
+        "Общество с ограниченной ответственностью Ижевский Авиационный Завод",
+        "ООО ИАЗ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "1841109463 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 8.2.2023.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1231800002609 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19640",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52455",
+      "type": "person",
+      "name": "Limited Liability Company TKH-Invest",
+      "aliases": [
+        "LLC TKH-Invest",
+        "Общество с ограниченной ответственностью ТКХ-Инвест"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7736666723 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 1.11.2013.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "5137746019989 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19641",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52456",
+      "type": "person",
+      "name": "Shenzhen Minghuaxin",
+      "aliases": [],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19642",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52457",
+      "type": "person",
+      "name": "Limited Liability Company Lukoil-Western Siberia",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5147094 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19644",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52458",
+      "type": "person",
+      "name": "Bekhan Ibrahimovich OZDOYEV",
+      "aliases": [
+        "Бекхан Ибрагимович ОЗДОЕВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19645",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52459",
+      "type": "person",
+      "name": "Vasiliy Nikolaevich TIKMENOV",
+      "aliases": [
+        "Василий Николаевич ТИКМЕНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19646",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52460",
+      "type": "person",
+      "name": "Maxim Sergeevich VAKSTEIN",
+      "aliases": [
+        "Максим Сергеевич ВАКШТЕЙН"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "672700855501 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19647",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52461",
+      "type": "person",
+      "name": "Orchid Shipmanagement LLC-FZ",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0013015 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19649",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52462",
+      "type": "person",
+      "name": "Aleksei Lvovich RAKHMANOV",
+      "aliases": [
+        "Алексей Львович РАХМАНОВ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "525900723537 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19650",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52463",
+      "type": "person",
+      "name": "Konstantin Valerievych ROGACH",
+      "aliases": [
+        "Konstantin Valerievich ROGACH",
+        "Konstantin Valerijevič ROGAČ",
+        "Константин Валериевич РОГАЧ"
+      ],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "National passport",
+          "value": "767782168 (passport-National passport)"
+        },
+        {
+          "type": "National passport",
+          "value": "37456882 (passport-National passport)"
+        },
+        {
+          "type": "National passport",
+          "value": "765305838 (passport-National passport)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19651",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52464",
+      "type": "person",
+      "name": "Transbunker-Novo Company Limited",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5183861 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19652",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52465",
+      "type": "person",
+      "name": "Valkur LLC",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5700831 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19653",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52466",
+      "type": "person",
+      "name": "Volga Oil Shipping Company",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5658026 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19654",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52467",
+      "type": "person",
+      "name": "Limited Liability Company ASFPV",
+      "aliases": [
+        "LLC ASFPV",
+        "Общество с Ограниченной Ответственностью АСФПВ",
+        "ООО АСФПВ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7804705606 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 24.11.2023.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19655",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52468",
+      "type": "person",
+      "name": "Limited Liability Company Dilmas",
+      "aliases": [
+        "ООО ДИЛМАС"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5545171 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19656",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52469",
+      "type": "person",
+      "name": "Limited Liability Company MORSKOY STANDARD",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5371527 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19657",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52470",
+      "type": "person",
+      "name": "Moonstone Maritime Corporation",
+      "aliases": [],
+      "country": "LIBERIA",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19658",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52471",
+      "type": "person",
+      "name": "Trans KA Tankers Management Company Limited",
+      "aliases": [],
+      "country": "TURKEY",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "1509747 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19659",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52472",
+      "type": "person",
+      "name": "Albatross Shipmanagement LLC-FZ",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0156598 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19660",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52473",
+      "type": "person",
+      "name": "Dreamer Shipmanagement LLC-FZ",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0032244 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19661",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52474",
+      "type": "person",
+      "name": "EMT Gemi İşletmeciliği AS",
+      "aliases": [],
+      "country": "UNKNOWN",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0115002 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19662",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52475",
+      "type": "person",
+      "name": "ESEA Venture Shipping Management LLC",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "6472902 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19663",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52476",
+      "type": "person",
+      "name": "Global Ship Solutions LLC",
+      "aliases": [],
+      "country": "AZERBAIJAN",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0025707 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19664",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52477",
+      "type": "person",
+      "name": "Glory Shipping HK Limited",
+      "aliases": [],
+      "country": "HONG KONG",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0082952 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19665",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52478",
+      "type": "person",
+      "name": "Limited Liability Company KONTUR SPB",
+      "aliases": [
+        "Общество с Ограниченной Ответственностью КОНТУР СПБ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "1991146 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19666",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52479",
+      "type": "person",
+      "name": "Limited Liability Company Kord-Bunker",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5793484 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19667",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52480",
+      "type": "person",
+      "name": "LLC Morskoy Standart-Bunker",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5901309 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19668",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52481",
+      "type": "person",
+      "name": "OOO Sea Engineering Limited",
+      "aliases": [
+        "OOO Si Inzhenering"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5103516 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19669",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52482",
+      "type": "person",
+      "name": "East Gemi İşletmeciliği AS",
+      "aliases": [],
+      "country": "TURKEY",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0026325 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19670",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52483",
+      "type": "person",
+      "name": "Limited Liability Company KORD COMPANY",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5705072 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19671",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52484",
+      "type": "person",
+      "name": "Joint Stock Company Elekond",
+      "aliases": [
+        "JSC Elekond",
+        "JSC Elecond",
+        "АО Элеконд"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "1827003592 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 10.2.1993.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "183801001 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19672",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52485",
+      "type": "person",
+      "name": "JSC Serpukhov Plant Metallist",
+      "aliases": [
+        "JSC Serpukovsky Plant Metallist",
+        "JSC Serpukhovsky Zavod Metallist",
+        "АО Серпуховский Завод Металлист"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "5043012881 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 25.7.2002.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "504301001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1025005598155 (regnumber-Registration Number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19673",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52486",
+      "type": "person",
+      "name": "Foundation for Advanced Studies",
+      "aliases": [
+        "Foundation for Advanced Research",
+        "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies",
+        "Фонд Перспективных Исследований"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1127799026596 (regnumber-Registration Number) (Place of registration: Russian Federation. Date of registration: 21.12.2012)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19674",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52487",
+      "type": "person",
+      "name": "Rustakt LLC",
+      "aliases": [
+        "ООО РУСТАКТ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "9703074147 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19675",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52488",
+      "type": "person",
+      "name": "Association League for Assistance to Defence Enterprises",
+      "aliases": [
+        "Ассоциация Лига Содействия Оборонным Предприятиям"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19676",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52489",
+      "type": "person",
+      "name": "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev",
+      "aliases": [
+        "JSC EOKB Signal named after A.I. Glukharev",
+        "Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева",
+        "АО ЭОКБ Сигнал им. А.И. Глухарева"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "6449013609 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 13.11.2002.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19677",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52490",
+      "type": "person",
+      "name": "LLC IONOS",
+      "aliases": [
+        "ООО ИОНОС"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "6168719068 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 25.8.2014.)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1146196001621 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "610101001 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19678",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52491",
+      "type": "person",
+      "name": "Alacritas Shipping FZE",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0044101 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19679",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52492",
+      "type": "person",
+      "name": "Limited Liability Company GAZPROMNEFT SHIPPING",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5438351 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19680",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52493",
+      "type": "person",
+      "name": "Mustafa Moin AYASH",
+      "aliases": [
+        "مصطفى معين عياش",
+        "Mustafa Moen AYYASH",
+        "Mustafa AIASH"
+      ],
+      "country": null,
+      "program": "HAM",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "National passport",
+          "value": "6080310 (passport-National passport) (Palestinian Passport)"
+        },
+        {
+          "type": "National passport",
+          "value": "6214861 (passport-National passport) (Palestinian Passport)"
+        },
+        {
+          "type": "Refugee Travel Document",
+          "value": "K1518177 (refugeecardid-Refugee Travel Document) (Austrian Refugee Travel Document)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19699",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602568"
         }
       ]
     }
