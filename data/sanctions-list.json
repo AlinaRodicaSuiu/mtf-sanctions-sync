@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-08",
+  "last_synchronised": "2026-12-09",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Tue, 08 Dec 2026 14:01:57 GMT",
+      "last_updated": "Wed, 09 Dec 2026 15:05:04 GMT",
       "fetched_this_run": true
     },
     {
@@ -19,7 +19,7 @@
       "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
       "license": "Open Government Licence v3.0",
       "code": "UK",
-      "last_updated": "Mon, 07 Dec 2026 10:02:57 GMT",
+      "last_updated": "Wed, 09 Dec 2026 11:04:12 GMT",
       "fetched_this_run": true
     },
     {
@@ -188974,7 +188974,7 @@
       "name": "FLORES MENDOZA, Severo",
       "aliases": [],
       "country": null,
-      "program": "ILLICIT-DRUGS-EO14059",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
       "listing_date": null,
       "imo": null,
       "flag": "-0-",
@@ -407791,6 +407791,46 @@
       ]
     },
     {
+      "id": "mtf-52494",
+      "type": "person",
+      "name": "GUTIERREZ AGUIRRE, Susana",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-58877",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52495",
+      "type": "entity",
+      "name": "RANCHO ELIZABETH",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-58878",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-38800",
       "type": "entity",
       "name": "FIRST FINANCIAL AND TECHNICAL DEVELOPMENT CENTER",
@@ -408911,6 +408951,66 @@
       ]
     },
     {
+      "id": "mtf-52496",
+      "type": "person",
+      "name": "BERRELLEZ PELAYO, Edgar Ruben",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-58994",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52497",
+      "type": "person",
+      "name": "CABALLERO BROUSSET, Alberto",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-58995",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52498",
+      "type": "person",
+      "name": "ESPERON OTERO, Daniel",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-58996",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-38743",
       "type": "entity",
       "name": "BANCO INTERNACIONAL DE COMERCIO S.A.",
@@ -408926,6 +409026,106 @@
         {
           "code": "OFAC",
           "source_id": "SDN-58997",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52499",
+      "type": "entity",
+      "name": "CUSTODIA REVENUE",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-58998",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52500",
+      "type": "entity",
+      "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59000",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52501",
+      "type": "entity",
+      "name": "KVY LA CRUZ, S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59001",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52502",
+      "type": "entity",
+      "name": "SERVICIOS DLMAR, S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59002",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52503",
+      "type": "entity",
+      "name": "VACACIONES VG, S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59003",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -410186,6 +410386,466 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59189",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52504",
+      "type": "person",
+      "name": "MEDRANO PALOMERA, Roberto",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59190",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52505",
+      "type": "person",
+      "name": "CUEVA COVARRUBIAS, Gabriel",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59191",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52506",
+      "type": "entity",
+      "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59192",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52507",
+      "type": "entity",
+      "name": "SIDERCO S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59193",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52508",
+      "type": "entity",
+      "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59194",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52509",
+      "type": "entity",
+      "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59195",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52510",
+      "type": "person",
+      "name": "MORIN FLORES, Raul",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59196",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52511",
+      "type": "person",
+      "name": "MACHUCA BAILON, Jose Antonio",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59197",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52512",
+      "type": "person",
+      "name": "OLAZABA RAZO, Fernando Antonio",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59198",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52513",
+      "type": "person",
+      "name": "ROJAS GARCIA, Jose Manuel",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59199",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52514",
+      "type": "person",
+      "name": "MURILLO PINEDA, Jose Ranferi",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59200",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52515",
+      "type": "person",
+      "name": "ARELLANO SANCHEZ, Eduardo",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59201",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52516",
+      "type": "person",
+      "name": "MURILLO PINEDA, Ranferi Eduardo",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59202",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52517",
+      "type": "person",
+      "name": "MACHAIN CHAVARIN, Hector Ivan",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59204",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52518",
+      "type": "person",
+      "name": "CONEJO CHAVEZ, Virginio",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59205",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52519",
+      "type": "person",
+      "name": "GARCIA ROJAS, Conrrado",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59206",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52520",
+      "type": "person",
+      "name": "DOMINGUEZ AGRAZ, Maclovio",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59207",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52521",
+      "type": "person",
+      "name": "MEZA ESPINOSA, Carlos Vidal",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59208",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52522",
+      "type": "person",
+      "name": "PARRA MARMOLEJO, Salvador Ulises",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59209",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52523",
+      "type": "person",
+      "name": "ISIORDIA MARQUEZ, Jorge Luis",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59210",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52524",
+      "type": "person",
+      "name": "LARIOS GARCIA, Martin",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59211",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52525",
+      "type": "person",
+      "name": "MARMOLEJO CARMONA, Edgar Eduardo",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59212",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52526",
+      "type": "person",
+      "name": "RIVERA NAVARRO, Nicolas",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59213",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
