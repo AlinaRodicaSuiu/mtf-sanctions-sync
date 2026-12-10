@@ -419107,6 +419107,480 @@
       "entity_id": "mtf-08790",
       "action": "modified",
       "note": "Record updated: FLORES MENDOZA, Severo"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52527",
+      "action": "added",
+      "note": "New listing detected: AL-AWLAKI, Sa'ad bin Atef"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52528",
+      "action": "added",
+      "note": "New listing detected: AL-QOSI, Ibrahim Ahmed Mahmoud"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52529",
+      "action": "added",
+      "note": "New listing detected: Ассоциация Лига Содействия Оборонным Предприятиям"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52530",
+      "action": "added",
+      "note": "New listing detected: ЗАО Гефест и Т"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52531",
+      "action": "added",
+      "note": "New listing detected: ФГАУ ВИТ ЭРА"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52532",
+      "action": "added",
+      "note": "New listing detected: ФГУП 18 ЦНИИ МО РФ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52533",
+      "action": "added",
+      "note": "New listing detected: Фонд Перспективных Исследований"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52534",
+      "action": "added",
+      "note": "New listing detected: غزة الآن"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52535",
+      "action": "added",
+      "note": "New listing detected: Акционерное общество АБС ЗЭИМ Автоматизация"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52536",
+      "action": "added",
+      "note": "New listing detected: АО Элеконд"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52537",
+      "action": "added",
+      "note": "New listing detected: АО ЭОКБ Сигнал им. А.И. Глухарева"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52538",
+      "action": "added",
+      "note": "New listing detected: АО НПП Звукотехника"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52539",
+      "action": "added",
+      "note": "New listing detected: АО НИИ ТП"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52540",
+      "action": "added",
+      "note": "New listing detected: АО НИИТС Синвент"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52541",
+      "action": "added",
+      "note": "New listing detected: АО Серпуховский Завод Металлист"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52542",
+      "action": "added",
+      "note": "New listing detected: ООО АСФПВ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52543",
+      "action": "added",
+      "note": "New listing detected: ООО ДИЛМАС"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52544",
+      "action": "added",
+      "note": "New listing detected: ООО ИАЗ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52545",
+      "action": "added",
+      "note": "New listing detected: Общество с Ограниченной Ответственностью КОНТУР СПБ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52546",
+      "action": "added",
+      "note": "New listing detected: Общество с ограниченной ответственностью ТКХ-Инвест"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52547",
+      "action": "added",
+      "note": "New listing detected: ООО Инжиниринг Групп"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52548",
+      "action": "added",
+      "note": "New listing detected: ООО Изовак"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-25615",
+      "action": "removed",
+      "note": "No longer present in source lists: общество \"АБС  ЗЭИМ  Автоматизация\""
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52437",
+      "action": "removed",
+      "note": "No longer present in source lists: Joint Stock Company ABS ZEIM Automation"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52438",
+      "action": "removed",
+      "note": "No longer present in source lists: Open Joint Stock Company All-Russian Scientific Research, Design and Technological Institute of Relay Construction with pilot production"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52440",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company Asset Automation"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52441",
+      "action": "removed",
+      "note": "No longer present in source lists: Joint Stock Company Sokol Asset"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52442",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company Asset Electro"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52445",
+      "action": "removed",
+      "note": "No longer present in source lists: LLC Izovac"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52446",
+      "action": "removed",
+      "note": "No longer present in source lists: LLC Engineering Group"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52447",
+      "action": "removed",
+      "note": "No longer present in source lists: JSC Research Institute of Technical Systems Sinvent"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52448",
+      "action": "removed",
+      "note": "No longer present in source lists: ERA Military Innovation Technopolis"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52450",
+      "action": "removed",
+      "note": "No longer present in source lists: Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52451",
+      "action": "removed",
+      "note": "No longer present in source lists: CJSC Gefest and T"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52452",
+      "action": "removed",
+      "note": "No longer present in source lists: JSC Research Institute of Precision Instruments NII TP"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52454",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company Izhevsk Aviation Plant"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52455",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company TKH-Invest"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52467",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company ASFPV"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52468",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company Dilmas"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52478",
+      "action": "removed",
+      "note": "No longer present in source lists: Limited Liability Company KONTUR SPB"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52484",
+      "action": "removed",
+      "note": "No longer present in source lists: Joint Stock Company Elekond"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52485",
+      "action": "removed",
+      "note": "No longer present in source lists: JSC Serpukhov Plant Metallist"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52486",
+      "action": "removed",
+      "note": "No longer present in source lists: Foundation for Advanced Studies"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52488",
+      "action": "removed",
+      "note": "No longer present in source lists: Association League for Assistance to Defence Enterprises"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52489",
+      "action": "removed",
+      "note": "No longer present in source lists: Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-13170",
+      "action": "modified",
+      "note": "Record updated: GAZA NOW"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-25619",
+      "action": "modified",
+      "note": "Record updated: Акционерное общество Сокол Эссет"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-48375",
+      "action": "modified",
+      "note": "Record updated: NORD AXIS LTD"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-48893",
+      "action": "modified",
+      "note": "Record updated: JSC RESEARCH AND PRODUCTION ENTERPRISE ZVUKOTEKHNIKA"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52433",
+      "action": "modified",
+      "note": "Record updated: 5 Segond"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52434",
+      "action": "modified",
+      "note": "Record updated: 400 Mawozo"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52435",
+      "action": "modified",
+      "note": "Record updated: Gran Ravine"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52436",
+      "action": "modified",
+      "note": "Record updated: Krazé Baryè"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52449",
+      "action": "modified",
+      "note": "Record updated: JSC Lavochkin Research and Production Association"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52453",
+      "action": "modified",
+      "note": "Record updated: Xinxiang Richful Lubricant Additive Company"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52456",
+      "action": "modified",
+      "note": "Record updated: Shenzhen Minghuaxin"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52457",
+      "action": "modified",
+      "note": "Record updated: Limited Liability Company Lukoil-Western Siberia"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52461",
+      "action": "modified",
+      "note": "Record updated: Orchid Shipmanagement LLC-FZ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52464",
+      "action": "modified",
+      "note": "Record updated: Transbunker-Novo Company Limited"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52465",
+      "action": "modified",
+      "note": "Record updated: Valkur LLC"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52466",
+      "action": "modified",
+      "note": "Record updated: Volga Oil Shipping Company"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52469",
+      "action": "modified",
+      "note": "Record updated: Limited Liability Company MORSKOY STANDARD"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52470",
+      "action": "modified",
+      "note": "Record updated: Moonstone Maritime Corporation"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52471",
+      "action": "modified",
+      "note": "Record updated: Trans KA Tankers Management Company Limited"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52472",
+      "action": "modified",
+      "note": "Record updated: Albatross Shipmanagement LLC-FZ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52473",
+      "action": "modified",
+      "note": "Record updated: Dreamer Shipmanagement LLC-FZ"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52474",
+      "action": "modified",
+      "note": "Record updated: EMT Gemi İşletmeciliği AS"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52475",
+      "action": "modified",
+      "note": "Record updated: ESEA Venture Shipping Management LLC"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52476",
+      "action": "modified",
+      "note": "Record updated: Global Ship Solutions LLC"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52477",
+      "action": "modified",
+      "note": "Record updated: Glory Shipping HK Limited"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52479",
+      "action": "modified",
+      "note": "Record updated: Limited Liability Company Kord-Bunker"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52480",
+      "action": "modified",
+      "note": "Record updated: LLC Morskoy Standart-Bunker"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52481",
+      "action": "modified",
+      "note": "Record updated: OOO Sea Engineering Limited"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52482",
+      "action": "modified",
+      "note": "Record updated: East Gemi İşletmeciliği AS"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52483",
+      "action": "modified",
+      "note": "Record updated: Limited Liability Company KORD COMPANY"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52487",
+      "action": "modified",
+      "note": "Record updated: Rustakt LLC"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52490",
+      "action": "modified",
+      "note": "Record updated: LLC IONOS"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52491",
+      "action": "modified",
+      "note": "Record updated: Alacritas Shipping FZE"
+    },
+    {
+      "date": "2026-12-10",
+      "entity_id": "mtf-52492",
+      "action": "modified",
+      "note": "Record updated: Limited Liability Company GAZPROMNEFT SHIPPING"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."

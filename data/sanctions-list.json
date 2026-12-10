@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-09",
+  "last_synchronised": "2026-12-10",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Wed, 09 Dec 2026 15:05:04 GMT",
+      "last_updated": "Thu, 10 Dec 2026 15:01:58 GMT",
       "fetched_this_run": true
     },
     {
@@ -28,7 +28,7 @@
       "list_url": "https://webgate.ec.europa.eu/fsd/fsf",
       "license": "EU document reuse policy — CC BY 4.0 (Commission Decision 2011/833/EU); attribution required",
       "code": "EU",
-      "last_updated": "07/12/2026",
+      "last_updated": "10/12/2026",
       "fetched_this_run": true
     }
   ],
@@ -277581,13 +277581,10 @@
       "id": "mtf-13170",
       "type": "entity",
       "name": "GAZA NOW",
-      "aliases": [
-        "غزة الآن",
-        "Gaza Now"
-      ],
+      "aliases": [],
       "country": null,
       "program": "SDGT",
-      "listing_date": "2026-11-16",
+      "listing_date": null,
       "imo": null,
       "flag": "-0-",
       "vessel_type": "-0-",
@@ -277597,11 +277594,6 @@
           "code": "OFAC",
           "source_id": "SDN-47635",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        },
-        {
-          "code": "EU",
-          "source_id": "EU.19700",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602568"
         }
       ]
     },
@@ -411706,6 +411698,46 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59359",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52527",
+      "type": "person",
+      "name": "AL-AWLAKI, Sa'ad bin Atef",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59360",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52528",
+      "type": "person",
+      "name": "AL-QOSI, Ibrahim Ahmed Mahmoud",
+      "aliases": [],
+      "country": null,
+      "program": "SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59361",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -822042,7 +822074,7 @@
         },
         {
           "code": "EU",
-          "source_id": "EU.19643",
+          "source_id": "EU.19813.61",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
@@ -833546,39 +833578,19 @@
       "id": "mtf-48893",
       "type": "entity",
       "name": "JSC RESEARCH AND PRODUCTION ENTERPRISE ZVUKOTEKHNIKA",
-      "aliases": [
-        "JSC NPP Zvukotekhnika",
-        "JSC NPP Zvukotechnika",
-        "Акционерное Общество Научно-Производственное Предприятие Звукотехника",
-        "АО НПП Звукотехника",
-        "JSC Research and Production Enterprise Zvukotekhnika"
-      ],
-      "country": "RUSSIAN FEDERATION",
+      "aliases": [],
+      "country": null,
       "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
       "listing_date": "12/09/2025",
       "imo": null,
       "flag": null,
       "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "3307011706 (taxid-Tax identification number) (Place of registration: Russian Federation.  Date of registration: 28.6.2002.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "333401001 (taxid-Tax identification number)"
-        }
-      ],
+      "identifiers": [],
       "sources": [
         {
           "code": "UK",
           "source_id": "RUS2948",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
-        },
-        {
-          "code": "EU",
-          "source_id": "EU.19635",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
     },
@@ -1052691,38 +1052703,6 @@
       ]
     },
     {
-      "id": "mtf-25615",
-      "type": "entity",
-      "name": "общество \"АБС  ЗЭИМ  Автоматизация\"",
-      "aliases": [
-        "JSC “ABS  ZEIM Automation”",
-        "Joint Stock  Company “ABS  ZEIM Automation”"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "2128006240 (taxid-Tax identification number)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1022101130314 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.14760.57",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
       "id": "mtf-25616",
       "type": "entity",
       "name": "Общество  с ограниченной  ответственностью  \"Эссет  Автоматизация\"",
@@ -1052820,39 +1052800,6 @@
         {
           "code": "EU",
           "source_id": "EU.14763.54",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
-      "id": "mtf-25619",
-      "type": "entity",
-      "name": "Акционерное  общество \"Сокол  Эссет\"",
-      "aliases": [
-        "JSC “Sokol  Essets”",
-        "JSC “Sokol  Asset”",
-        "Joint Stock  Company “Sokol  Asset”"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Registration Number",
-          "value": "1237700271423 (regnumber-Registration Number)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "9710112971 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.14764.53",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
         }
       ]
@@ -1058128,151 +1058075,6 @@
       ]
     },
     {
-      "id": "mtf-52433",
-      "type": "person",
-      "name": "5 Segond",
-      "aliases": [],
-      "country": "HAITI",
-      "program": "HR",
-      "listing_date": "2026-11-16",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17649",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52434",
-      "type": "person",
-      "name": "400 Mawozo",
-      "aliases": [],
-      "country": "HAITI",
-      "program": "HR",
-      "listing_date": "2026-11-16",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17650",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52435",
-      "type": "person",
-      "name": "Gran Ravine",
-      "aliases": [],
-      "country": "HAITI",
-      "program": "HR",
-      "listing_date": "2026-11-16",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17651",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52436",
-      "type": "person",
-      "name": "Krazé Baryè",
-      "aliases": [],
-      "country": "HAITI",
-      "program": "HR",
-      "listing_date": "2026-11-16",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17652",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52437",
-      "type": "person",
-      "name": "Joint Stock Company ABS ZEIM Automation",
-      "aliases": [
-        "JSC ABS ZEIM Automation",
-        "Акционерное общество АБС ЗЭИМ Автоматизация"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "2128006240 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 12.8.1992.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "1022101130314 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17657",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52438",
-      "type": "person",
-      "name": "Open Joint Stock Company All-Russian Scientific Research, Design and Technological Institute of Relay Construction with pilot production",
-      "aliases": [
-        "JSC VNIIR",
-        "Открытое акционерное общество Всероссийский научно-исследовательский, проектно-конструкторский и технологический институт релестроения с опытным производством",
-        "АО Вниир"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "2128001516 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 19.6.1996.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1022101131580 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17658",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
       "id": "mtf-52439",
       "type": "person",
       "name": "Irina Vladimirovna KHARISOVA",
@@ -1058295,108 +1058097,6 @@
         {
           "code": "EU",
           "source_id": "EU.17659",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52440",
-      "type": "person",
-      "name": "Limited Liability Company Asset Automation",
-      "aliases": [
-        "LLC Asset Automation",
-        "LLC Scientific and Production Enterprise ABS Electro",
-        "LLC NPP ABS Electro",
-        "ABS Electro Group",
-        "Общество с ограниченной ответственностью Эссет Автоматизация"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "2130102938 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 27.4.2012.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1122130005502 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17660",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52441",
-      "type": "person",
-      "name": "Joint Stock Company Sokol Asset",
-      "aliases": [
-        "JSC Sokol Asset",
-        "JSC Sokol Essets",
-        "Акционерное общество Сокол Эссет"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "9710112971 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 11.4.2023.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1237700271423 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17661",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52442",
-      "type": "person",
-      "name": "Limited Liability Company Asset Electro",
-      "aliases": [
-        "LLC Asset Electro",
-        "LLC Esset Electro",
-        "LLC NPP ABS Electro",
-        "Общество с ограниченной ответственностью Эссет Электро"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-07-17",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "7710911530 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 23.4.2012)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1127746315762 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.17662",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
         }
       ]
@@ -1058439,414 +1058139,6 @@
         {
           "code": "EU",
           "source_id": "EU.19629",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52445",
-      "type": "person",
-      "name": "LLC Izovac",
-      "aliases": [
-        "ТАА Iзавак",
-        "ООО Изовак"
-      ],
-      "country": "BELARUS",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Registration Number",
-          "value": "100133538 (regnumber-Registration Number) (Place of registration: Republic of Belarus. Date of registration: 25.2.1992.)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19630",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52446",
-      "type": "person",
-      "name": "LLC Engineering Group",
-      "aliases": [
-        "Inzhiniring Grupp OOO",
-        "OOO Izovak Engineering",
-        "ООО Инжиниринг Групп"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "7708387990 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 16.9.2020.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1207700340759 (regnumber-Registration Number)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "770401001 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19631",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52447",
-      "type": "person",
-      "name": "JSC Research Institute of Technical Systems Sinvent",
-      "aliases": [
-        "JSC Research Institute of Transport Systems Sinvent",
-        "JSC Scientific Research Institute of Technical Systems Synvent",
-        "NIITS Sinvent",
-        "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
-        "АО НИИТС Синвент"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "7806016672 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 21.2.1994.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "781001001 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19632",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52448",
-      "type": "person",
-      "name": "ERA Military Innovation Technopolis",
-      "aliases": [
-        "FGAU VIT ERA",
-        "VIT ERA FSAI",
-        "Военный Инновационный Техноролис ЭРА",
-        "Техноролис ЭРА",
-        "ФГАУ ВИТ ЭРА"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "2539025440 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 22.1.2003)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1032502119715 (regnumber-Registration Number)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "230101001 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19633",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52449",
-      "type": "person",
-      "name": "JSC Lavochkin Research and Production Association",
-      "aliases": [
-        "Joint Stock Company Research and Production Association Named After S.A. Lavochkina",
-        "JSC NPO LAVOCHKINA",
-        "NPO Lavochkin",
-        "Lavochkin Association",
-        "Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина",
-        "АО НПО ЛАВОЧКИНА",
-        "Ассоциация Лавочкина"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "5047196566 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 5.4.2017.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1175029009363 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19634",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52450",
-      "type": "person",
-      "name": "Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
-      "aliases": [
-        "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
-        "FGUP 18 TsNII MO RF",
-        "FSUE 18 Central Research Institute",
-        "Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации",
-        "ФГУП 18 ЦНИИ МО РФ"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "7720090314 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 8.8.1934; 30.1.2003.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "772001001 (taxid-Tax identification number)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1037700091736 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19636",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52451",
-      "type": "person",
-      "name": "CJSC Gefest and T",
-      "aliases": [
-        "CJSC GEFEST I T",
-        "ЗАО Гефест и Т"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "5013013165 (taxid-Tax identification number) (Date of registration: 3.3.1992. Place of registration: Russian Federation.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "504001001 (taxid-Tax identification number)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1025001628630 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19637",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52452",
-      "type": "person",
-      "name": "JSC Research Institute of Precision Instruments NII TP",
-      "aliases": [
-        "АО НИИ ТП"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19638",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52453",
-      "type": "person",
-      "name": "Xinxiang Richful Lubricant Additive Company",
-      "aliases": [
-        "Xinxiang Ruifeng New Materials Co., Ltd",
-        "瑞丰新材"
-      ],
-      "country": "CHINA",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19639",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52454",
-      "type": "person",
-      "name": "Limited Liability Company Izhevsk Aviation Plant",
-      "aliases": [
-        "LLC Izhevsk Aviation Plant",
-        "LLC IAZ",
-        "LLC Izhevsk Aircraft Plant",
-        "Общество с ограниченной ответственностью Ижевский Авиационный Завод",
-        "ООО ИАЗ"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "1841109463 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 8.2.2023.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1231800002609 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19640",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52455",
-      "type": "person",
-      "name": "Limited Liability Company TKH-Invest",
-      "aliases": [
-        "LLC TKH-Invest",
-        "Общество с ограниченной ответственностью ТКХ-Инвест"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "7736666723 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 1.11.2013.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "5137746019989 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19641",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52456",
-      "type": "person",
-      "name": "Shenzhen Minghuaxin",
-      "aliases": [],
-      "country": null,
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19642",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52457",
-      "type": "person",
-      "name": "Limited Liability Company Lukoil-Western Siberia",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5147094 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19644",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
@@ -1058923,31 +1058215,6 @@
       ]
     },
     {
-      "id": "mtf-52461",
-      "type": "person",
-      "name": "Orchid Shipmanagement LLC-FZ",
-      "aliases": [],
-      "country": "UNITED ARAB EMIRATES",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0013015 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19649",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
       "id": "mtf-52462",
       "type": "person",
       "name": "Aleksei Lvovich RAKHMANOV",
@@ -1059012,773 +1058279,6 @@
       ]
     },
     {
-      "id": "mtf-52464",
-      "type": "person",
-      "name": "Transbunker-Novo Company Limited",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5183861 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19652",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52465",
-      "type": "person",
-      "name": "Valkur LLC",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5700831 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19653",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52466",
-      "type": "person",
-      "name": "Volga Oil Shipping Company",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5658026 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19654",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52467",
-      "type": "person",
-      "name": "Limited Liability Company ASFPV",
-      "aliases": [
-        "LLC ASFPV",
-        "Общество с Ограниченной Ответственностью АСФПВ",
-        "ООО АСФПВ"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "7804705606 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 24.11.2023.)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19655",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52468",
-      "type": "person",
-      "name": "Limited Liability Company Dilmas",
-      "aliases": [
-        "ООО ДИЛМАС"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5545171 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19656",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52469",
-      "type": "person",
-      "name": "Limited Liability Company MORSKOY STANDARD",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5371527 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19657",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52470",
-      "type": "person",
-      "name": "Moonstone Maritime Corporation",
-      "aliases": [],
-      "country": "LIBERIA",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19658",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52471",
-      "type": "person",
-      "name": "Trans KA Tankers Management Company Limited",
-      "aliases": [],
-      "country": "TURKEY",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "1509747 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19659",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52472",
-      "type": "person",
-      "name": "Albatross Shipmanagement LLC-FZ",
-      "aliases": [],
-      "country": "UNITED ARAB EMIRATES",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0156598 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19660",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52473",
-      "type": "person",
-      "name": "Dreamer Shipmanagement LLC-FZ",
-      "aliases": [],
-      "country": "UNITED ARAB EMIRATES",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0032244 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19661",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52474",
-      "type": "person",
-      "name": "EMT Gemi İşletmeciliği AS",
-      "aliases": [],
-      "country": "UNKNOWN",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0115002 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19662",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52475",
-      "type": "person",
-      "name": "ESEA Venture Shipping Management LLC",
-      "aliases": [],
-      "country": "UNITED ARAB EMIRATES",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "6472902 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19663",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52476",
-      "type": "person",
-      "name": "Global Ship Solutions LLC",
-      "aliases": [],
-      "country": "AZERBAIJAN",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0025707 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19664",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52477",
-      "type": "person",
-      "name": "Glory Shipping HK Limited",
-      "aliases": [],
-      "country": "HONG KONG",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0082952 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19665",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52478",
-      "type": "person",
-      "name": "Limited Liability Company KONTUR SPB",
-      "aliases": [
-        "Общество с Ограниченной Ответственностью КОНТУР СПБ"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "1991146 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19666",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52479",
-      "type": "person",
-      "name": "Limited Liability Company Kord-Bunker",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5793484 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19667",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52480",
-      "type": "person",
-      "name": "LLC Morskoy Standart-Bunker",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5901309 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19668",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52481",
-      "type": "person",
-      "name": "OOO Sea Engineering Limited",
-      "aliases": [
-        "OOO Si Inzhenering"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5103516 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19669",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52482",
-      "type": "person",
-      "name": "East Gemi İşletmeciliği AS",
-      "aliases": [],
-      "country": "TURKEY",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0026325 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19670",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52483",
-      "type": "person",
-      "name": "Limited Liability Company KORD COMPANY",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5705072 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19671",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52484",
-      "type": "person",
-      "name": "Joint Stock Company Elekond",
-      "aliases": [
-        "JSC Elekond",
-        "JSC Elecond",
-        "АО Элеконд"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "1827003592 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 10.2.1993.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "183801001 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19672",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52485",
-      "type": "person",
-      "name": "JSC Serpukhov Plant Metallist",
-      "aliases": [
-        "JSC Serpukovsky Plant Metallist",
-        "JSC Serpukhovsky Zavod Metallist",
-        "АО Серпуховский Завод Металлист"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "5043012881 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 25.7.2002.)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "504301001 (taxid-Tax identification number)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1025005598155 (regnumber-Registration Number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19673",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52486",
-      "type": "person",
-      "name": "Foundation for Advanced Studies",
-      "aliases": [
-        "Foundation for Advanced Research",
-        "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies",
-        "Фонд Перспективных Исследований"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Registration Number",
-          "value": "1127799026596 (regnumber-Registration Number) (Place of registration: Russian Federation. Date of registration: 21.12.2012)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19674",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52487",
-      "type": "person",
-      "name": "Rustakt LLC",
-      "aliases": [
-        "ООО РУСТАКТ"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "9703074147 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19675",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52488",
-      "type": "person",
-      "name": "Association League for Assistance to Defence Enterprises",
-      "aliases": [
-        "Ассоциация Лига Содействия Оборонным Предприятиям"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19676",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52489",
-      "type": "person",
-      "name": "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev",
-      "aliases": [
-        "JSC EOKB Signal named after A.I. Glukharev",
-        "Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева",
-        "АО ЭОКБ Сигнал им. А.И. Глухарева"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "6449013609 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 13.11.2002.)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19677",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52490",
-      "type": "person",
-      "name": "LLC IONOS",
-      "aliases": [
-        "ООО ИОНОС"
-      ],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "Tax identification number",
-          "value": "6168719068 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 25.8.2014.)"
-        },
-        {
-          "type": "Registration Number",
-          "value": "1146196001621 (regnumber-Registration Number)"
-        },
-        {
-          "type": "Tax identification number",
-          "value": "610101001 (taxid-Tax identification number)"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19678",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52491",
-      "type": "person",
-      "name": "Alacritas Shipping FZE",
-      "aliases": [],
-      "country": "UNITED ARAB EMIRATES",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "0044101 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19679",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
-      "id": "mtf-52492",
-      "type": "person",
-      "name": "Limited Liability Company GAZPROMNEFT SHIPPING",
-      "aliases": [],
-      "country": "RUSSIAN FEDERATION",
-      "program": "UKR",
-      "listing_date": "2026-06-15",
-      "imo": null,
-      "flag": null,
-      "vessel_type": null,
-      "identifiers": [
-        {
-          "type": "IMO (vessel identification)",
-          "value": "5438351 (imo-IMO (vessel identification))"
-        }
-      ],
-      "sources": [
-        {
-          "code": "EU",
-          "source_id": "EU.19680",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
-        }
-      ]
-    },
-    {
       "id": "mtf-52493",
       "type": "person",
       "name": "Mustafa Moin AYASH",
@@ -1059812,6 +1058312,1416 @@
           "code": "EU",
           "source_id": "EU.19699",
           "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602568"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52434",
+      "type": "entity",
+      "name": "400 Mawozo",
+      "aliases": [],
+      "country": "UNKNOWN",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19769.85",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52433",
+      "type": "entity",
+      "name": "5 Segond",
+      "aliases": [],
+      "country": "UNKNOWN",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19770.63",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52491",
+      "type": "entity",
+      "name": "Alacritas Shipping FZE",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0044101 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19771.62",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52529",
+      "type": "entity",
+      "name": "Ассоциация Лига Содействия Оборонным Предприятиям",
+      "aliases": [
+        "Association League for Assistance to Defence Enterprises"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19772.61",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52530",
+      "type": "entity",
+      "name": "ЗАО Гефест и Т",
+      "aliases": [
+        "CJSC GEFEST I T",
+        "CJSC Gefest and T"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1025001628630 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "504001001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "5013013165 (taxid-Tax identification number) (Date of registration: 3.3.1992. Place of registration: Russian Federation.)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "5013013165 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19773.60",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.19825.28",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52473",
+      "type": "entity",
+      "name": "Dreamer Shipmanagement LLC-FZ",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0032244 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19774.59",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52482",
+      "type": "entity",
+      "name": "East Gemi İşletmeciliği AS",
+      "aliases": [],
+      "country": "TURKEY",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0026325 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19775.58",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52474",
+      "type": "entity",
+      "name": "EMT Gemi İşletmeciliği AS",
+      "aliases": [],
+      "country": "UNKNOWN",
+      "program": "UKR",
+      "listing_date": null,
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0115002 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19776.57",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52531",
+      "type": "entity",
+      "name": "ФГАУ ВИТ ЭРА",
+      "aliases": [
+        "Техноролис ЭРА",
+        "Военный Инновационный Техноролис ЭРА",
+        "VIT ERA FSAI",
+        "FGAU VIT ERA",
+        "ERA Military Innovation Technopolis"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "230101001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1032502119715 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "2539025440 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 22.1.2003)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19778.55",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52475",
+      "type": "entity",
+      "name": "ESEA Venture Shipping Management LLC",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "6472902 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19779.54",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52532",
+      "type": "entity",
+      "name": "ФГУП 18 ЦНИИ МО РФ",
+      "aliases": [
+        "Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации",
+        "FSUE 18 Central Research Institute",
+        "FGUP 18 TsNII MO RF",
+        "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+        "Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1037700091736 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "772001001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "7720090314 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 8.8.1934; 30.1.2003.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19780.32",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52533",
+      "type": "entity",
+      "name": "Фонд Перспективных Исследований",
+      "aliases": [
+        "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies",
+        "Foundation for Advanced Research",
+        "Foundation for Advanced Studies"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1127799026596 (regnumber-Registration Number) (Place of registration: Russian Federation. Date of registration: 21.12.2012)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19781.31",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52534",
+      "type": "entity",
+      "name": "غزة الآن",
+      "aliases": [
+        "Gaza Now"
+      ],
+      "country": null,
+      "program": "HAM",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19782.30",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602568"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52476",
+      "type": "entity",
+      "name": "Global Ship Solutions LLC",
+      "aliases": [],
+      "country": "AZERBAIJAN",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0025707 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19783.29",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52477",
+      "type": "entity",
+      "name": "Glory Shipping HK Limited",
+      "aliases": [],
+      "country": "HONG KONG",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0082952 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19784.28",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52435",
+      "type": "entity",
+      "name": "Gran Ravine",
+      "aliases": [],
+      "country": "HAITI",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19785.27",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52535",
+      "type": "entity",
+      "name": "Акционерное общество АБС ЗЭИМ Автоматизация",
+      "aliases": [
+        "JSC ABS ZEIM Automation",
+        "Joint Stock Company ABS ZEIM Automation"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "1022101130314 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "2128006240 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 12.8.1992.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19786.26",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52536",
+      "type": "entity",
+      "name": "АО Элеконд",
+      "aliases": [
+        "JSC Elecond",
+        "JSC Elekond",
+        "Joint Stock Company Elekond"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "183801001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "1827003592 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19788.24",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-25619",
+      "type": "entity",
+      "name": "Акционерное общество Сокол Эссет",
+      "aliases": [
+        "JSC Sokol Essets",
+        "JSC Sokol Asset",
+        "Joint Stock Company Sokol Asset"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-07-17",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1237700271423 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "9710112971 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19789.23",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601779&qid=1785514544714"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52537",
+      "type": "entity",
+      "name": "АО ЭОКБ Сигнал им. А.И. Глухарева",
+      "aliases": [
+        "Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева",
+        "JSC EOKB Signal named after A.I. Glukharev",
+        "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "6449013609 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19790.1",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52449",
+      "type": "entity",
+      "name": "JSC Lavochkin Research and Production Association",
+      "aliases": [
+        "Joint Stock Company Research and Production Association Named After S.A. Lavochkina",
+        "JSC NPO LAVOCHKINA",
+        "NPO Lavochkin",
+        "Lavochkin Association",
+        "Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина",
+        "АО НПО ЛАВОЧКИНА",
+        "Ассоциация Лавочкина"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1175029009363 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "5047196566 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19791.0",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52538",
+      "type": "entity",
+      "name": "АО НПП Звукотехника",
+      "aliases": [
+        "Акционерное Общество Научно-Производственное Предприятие Звукотехника",
+        "JSC NPP Zvukotechnika",
+        "JSC NPP Zvukotekhnika",
+        "JSC Research and Production Enterprise Zvukotekhnika"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "333401001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "3307011706 (taxid-Tax identification number) (Place of registration: Russian Federation. Date of registration: 28.6.2002.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19792.96",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52539",
+      "type": "entity",
+      "name": "АО НИИ ТП",
+      "aliases": [
+        "JSC Research Institute of Precision Instruments NII TP"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19793.95",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52540",
+      "type": "entity",
+      "name": "АО НИИТС Синвент",
+      "aliases": [
+        "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
+        "NIITS Sinvent",
+        "JSC Scientific Research Institute of Technical Systems Synvent",
+        "JSC Research Institute of Transport Systems Sinvent",
+        "JSC Research Institute of Technical Systems Sinvent"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "781001001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "7806016672 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19795.93",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52541",
+      "type": "entity",
+      "name": "АО Серпуховский Завод Металлист",
+      "aliases": [
+        "JSC Serpukhovsky Zavod Metallist",
+        "JSC Serpukovsky Plant Metallist",
+        "JSC Serpukhov Plant Metallist"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1025005598155 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "504301001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "5043012881 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19796.92",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52436",
+      "type": "entity",
+      "name": "Krazé Baryè",
+      "aliases": [],
+      "country": "HAITI",
+      "program": "HR",
+      "listing_date": "2026-11-16",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19797.91",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602569"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52542",
+      "type": "entity",
+      "name": "ООО АСФПВ",
+      "aliases": [
+        "Общество с Ограниченной Ответственностью АСФПВ",
+        "LLC ASFPV",
+        "Limited Liability Company ASFPV"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "7804705606 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19798.90",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52543",
+      "type": "entity",
+      "name": "ООО ДИЛМАС",
+      "aliases": [
+        "Limited Liability Company Dilmas"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5545171 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19799.89",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52492",
+      "type": "entity",
+      "name": "Limited Liability Company GAZPROMNEFT SHIPPING",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5438351 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19800.95",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52544",
+      "type": "entity",
+      "name": "ООО ИАЗ",
+      "aliases": [
+        "Общество с ограниченной ответственностью Ижевский Авиационный Завод",
+        "LLC Izhevsk Aircraft Plant",
+        "LLC IAZ",
+        "LLC Izhevsk Aviation Plant",
+        "Limited Liability Company Izhevsk Aviation Plant"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "1231800002609 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "1841109463 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19801.94",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52545",
+      "type": "entity",
+      "name": "Общество с Ограниченной Ответственностью КОНТУР СПБ",
+      "aliases": [
+        "Limited Liability Company KONTUR SPB"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "1991146 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19802.93",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52483",
+      "type": "entity",
+      "name": "Limited Liability Company KORD COMPANY",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5705072 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19803.92",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52479",
+      "type": "entity",
+      "name": "Limited Liability Company Kord-Bunker",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5793484 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19804.91",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52457",
+      "type": "entity",
+      "name": "Limited Liability Company Lukoil-Western Siberia",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5147094 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19805.90",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52469",
+      "type": "entity",
+      "name": "Limited Liability Company MORSKOY STANDARD",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": null,
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5371527 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19807.88",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52546",
+      "type": "entity",
+      "name": "Общество с ограниченной ответственностью ТКХ-Инвест",
+      "aliases": [
+        "LLC TKH-Invest",
+        "Limited Liability Company TKH-Invest"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "5137746019989 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "7736666723 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19808.87",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52547",
+      "type": "entity",
+      "name": "ООО Инжиниринг Групп",
+      "aliases": [
+        "OOO Izovak Engineering",
+        "Inzhiniring Grupp OOO",
+        "LLC Engineering Group"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "770401001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1207700340759 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "7708387990 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19809.86",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52490",
+      "type": "entity",
+      "name": "LLC IONOS",
+      "aliases": [
+        "ООО ИОНОС"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "610101001 (taxid-Tax identification number)"
+        },
+        {
+          "type": "Registration Number",
+          "value": "1146196001621 (regnumber-Registration Number)"
+        },
+        {
+          "type": "Tax identification number",
+          "value": "6168719068 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19810.64",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52480",
+      "type": "entity",
+      "name": "LLC Morskoy Standart-Bunker",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5901309 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19811.63",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52470",
+      "type": "entity",
+      "name": "Moonstone Maritime Corporation",
+      "aliases": [],
+      "country": "LIBERIA",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19812.62",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52481",
+      "type": "entity",
+      "name": "OOO Sea Engineering Limited",
+      "aliases": [
+        "OOO Si Inzhenering"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5103516 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19814.60",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52461",
+      "type": "entity",
+      "name": "Orchid Shipmanagement LLC-FZ",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0013015 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19815.59",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52487",
+      "type": "entity",
+      "name": "Rustakt LLC",
+      "aliases": [
+        "ООО РУСТАКТ"
+      ],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Tax identification number",
+          "value": "9703074147 (taxid-Tax identification number)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19816.58",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52471",
+      "type": "entity",
+      "name": "Trans KA Tankers Management Company Limited",
+      "aliases": [],
+      "country": "TURKEY",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "1509747 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19817.57",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52464",
+      "type": "entity",
+      "name": "Transbunker-Novo Company Limited",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5183861 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19818.56",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52465",
+      "type": "entity",
+      "name": "Valkur LLC",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5700831 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19819.55",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52466",
+      "type": "entity",
+      "name": "Volga Oil Shipping Company",
+      "aliases": [],
+      "country": "RUSSIAN FEDERATION",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "5658026 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19821.32",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52453",
+      "type": "entity",
+      "name": "Xinxiang Richful Lubricant Additive Company",
+      "aliases": [
+        "Xinxiang Ruifeng New Materials Co., Ltd",
+        "瑞丰新材"
+      ],
+      "country": "CHINA",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19822.31",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52456",
+      "type": "entity",
+      "name": "Shenzhen Minghuaxin",
+      "aliases": [],
+      "country": null,
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19823.30",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52548",
+      "type": "entity",
+      "name": "ООО Изовак",
+      "aliases": [
+        "ТАА Iзавак",
+        "LLC Izovac"
+      ],
+      "country": "BELARUS",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "Registration Number",
+          "value": "100133538 (regnumber-Registration Number) (Place of registration: Republic of Belarus. Date of registration: 25.2.1992.)"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19824.29",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52472",
+      "type": "entity",
+      "name": "Albatross Shipmanagement LLC-FZ",
+      "aliases": [],
+      "country": "UNITED ARAB EMIRATES",
+      "program": "UKR",
+      "listing_date": "2026-06-15",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [
+        {
+          "type": "IMO (vessel identification)",
+          "value": "0156598 (imo-IMO (vessel identification))"
+        }
+      ],
+      "sources": [
+        {
+          "code": "EU",
+          "source_id": "EU.19826.27",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601361"
         }
       ]
     }
