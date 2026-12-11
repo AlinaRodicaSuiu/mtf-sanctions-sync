@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-10",
+  "last_synchronised": "2026-12-11",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -19,7 +19,7 @@
       "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
       "license": "Open Government Licence v3.0",
       "code": "UK",
-      "last_updated": "Wed, 09 Dec 2026 11:04:12 GMT",
+      "last_updated": "Fri, 11 Dec 2026 12:04:59 GMT",
       "fetched_this_run": true
     },
     {
@@ -450892,24 +450892,10 @@
       ]
     },
     {
-      "id": "mtf-20472",
+      "id": "mtf-52549",
       "type": "entity",
-      "name": "'ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
-      "aliases": [
-        "‘Abd al-Rahman Muhammad Mustafa Shaykhlari",
-        "Umar Muhammad Khalil Mustafa",
-        "Abdul Rahman Muhammad al-Bayati",
-        "Tahir Muhammad Khalil Mustafa al-Bayati",
-        "Aliazra Ra’ad Ahmad",
-        "Abu-Shuayb",
-        "Hajji Iman",
-        "Abu Iman",
-        "Abu Ala",
-        "Abu Hasan",
-        "Abu Muhammad",
-        "Abu Zayna",
-        "Abd Al-Rahman Muhammad Mustafa Al-Qaduli"
-      ],
+      "name": "'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI",
+      "aliases": [],
       "country": null,
       "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
       "listing_date": "23/09/2014",
@@ -450927,11 +450913,6 @@
           "code": "UK",
           "source_id": "AQD0086",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
-        },
-        {
-          "code": "EU",
-          "source_id": "EU.2914.30",
-          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202400372"
         }
       ]
     },
@@ -451136,9 +451117,303 @@
       ]
     },
     {
+      "id": "mtf-52550",
+      "type": "entity",
+      "name": "ABU ALA'A",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52551",
+      "type": "entity",
+      "name": "ABU ALAA AL-AFRI",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52552",
+      "type": "entity",
+      "name": "ABU ALA'A AL-ANBARI",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52553",
+      "type": "entity",
+      "name": "ABDALLAH RASHID AL-BAGHDADI",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
       "id": "mtf-39495",
       "type": "entity",
       "name": "Ra'ad Ahmad Aliazra",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52554",
+      "type": "entity",
+      "name": "ABU SUHAYB AL-IRAQI",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52555",
+      "type": "entity",
+      "name": "ABU ALA AL-DURR AL-ISLAM",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-20472",
+      "type": "entity",
+      "name": "'ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+      "aliases": [
+        "‘Abd al-Rahman Muhammad Mustafa Shaykhlari",
+        "Umar Muhammad Khalil Mustafa",
+        "Abdul Rahman Muhammad al-Bayati",
+        "Tahir Muhammad Khalil Mustafa al-Bayati",
+        "Aliazra Ra’ad Ahmad",
+        "Abu-Shuayb",
+        "Hajji Iman",
+        "Abu Iman",
+        "Abu Ala",
+        "Abu Hasan",
+        "Abu Muhammad",
+        "Abu Zayna",
+        "Abd Al-Rahman Muhammad Mustafa Al-Qaduli"
+      ],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "EU",
+          "source_id": "EU.2914.30",
+          "list_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202400372"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52556",
+      "type": "entity",
+      "name": "ABU MUS'AB AL-SHAMI",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52557",
+      "type": "entity",
+      "name": "SAYYID DAKHIL",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52558",
+      "type": "entity",
+      "name": "ABU EMAN",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52559",
+      "type": "entity",
+      "name": "HAJJI EMAN",
       "aliases": [],
       "country": null,
       "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
@@ -451186,6 +451461,81 @@
       ]
     },
     {
+      "id": "mtf-52560",
+      "type": "entity",
+      "name": "HAJI IMAM",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52561",
+      "type": "entity",
+      "name": "ABU HASAN QARDASH",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52562",
+      "type": "entity",
+      "name": "HAJJI TAHA",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
       "id": "mtf-39497",
       "type": "entity",
       "name": "Muhammad Khalil Mustafa al-Bayati Tahir",
@@ -451211,9 +451561,59 @@
       ]
     },
     {
+      "id": "mtf-52563",
+      "type": "entity",
+      "name": "ABU UBAYDA",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
       "id": "mtf-39498",
       "type": "entity",
       "name": "Muhammad Khalil Mustafa Umar",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "23/09/2014",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "AQD0086",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52564",
+      "type": "entity",
+      "name": "ABU ZAYNAB",
       "aliases": [],
       "country": null,
       "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
@@ -487532,6 +487932,11 @@
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         },
         {
+          "code": "UK",
+          "source_id": "AQD0243",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
           "code": "EU",
           "source_id": "EU.3205.46",
           "list_url": "http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0013&from=EN"
@@ -487551,6 +487956,11 @@
       "vessel_type": null,
       "identifiers": [],
       "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0243",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
         {
           "code": "UK",
           "source_id": "AQD0243",
@@ -513466,6 +513876,26 @@
       "id": "mtf-40735",
       "type": "entity",
       "name": "Ashraf al-Qizani",
+      "aliases": [],
+      "country": null,
+      "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "29/12/2021",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "AQD0375",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52565",
+      "type": "entity",
+      "name": "Obeida El Kefi ABU",
       "aliases": [],
       "country": null,
       "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",

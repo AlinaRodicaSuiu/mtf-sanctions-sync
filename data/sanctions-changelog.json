@@ -419581,6 +419581,120 @@
       "entity_id": "mtf-52492",
       "action": "modified",
       "note": "Record updated: Limited Liability Company GAZPROMNEFT SHIPPING"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52549",
+      "action": "added",
+      "note": "New listing detected: 'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52550",
+      "action": "added",
+      "note": "New listing detected: ABU ALA'A"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52551",
+      "action": "added",
+      "note": "New listing detected: ABU ALAA AL-AFRI"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52552",
+      "action": "added",
+      "note": "New listing detected: ABU ALA'A AL-ANBARI"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52553",
+      "action": "added",
+      "note": "New listing detected: ABDALLAH RASHID AL-BAGHDADI"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52554",
+      "action": "added",
+      "note": "New listing detected: ABU SUHAYB AL-IRAQI"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52555",
+      "action": "added",
+      "note": "New listing detected: ABU ALA AL-DURR AL-ISLAM"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52556",
+      "action": "added",
+      "note": "New listing detected: ABU MUS'AB AL-SHAMI"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52557",
+      "action": "added",
+      "note": "New listing detected: SAYYID DAKHIL"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52558",
+      "action": "added",
+      "note": "New listing detected: ABU EMAN"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52559",
+      "action": "added",
+      "note": "New listing detected: HAJJI EMAN"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52560",
+      "action": "added",
+      "note": "New listing detected: HAJI IMAM"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52561",
+      "action": "added",
+      "note": "New listing detected: ABU HASAN QARDASH"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52562",
+      "action": "added",
+      "note": "New listing detected: HAJJI TAHA"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52563",
+      "action": "added",
+      "note": "New listing detected: ABU UBAYDA"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52564",
+      "action": "added",
+      "note": "New listing detected: ABU ZAYNAB"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-52565",
+      "action": "added",
+      "note": "New listing detected: Obeida El Kefi ABU"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-19608",
+      "action": "modified",
+      "note": "Record updated: MOHAMMAD TAHIR HAMMID HUSSEIN"
+    },
+    {
+      "date": "2026-12-11",
+      "entity_id": "mtf-40151",
+      "action": "modified",
+      "note": "Record updated: Abdelhamid AL KURDI"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."
