@@ -419695,6 +419695,84 @@
       "entity_id": "mtf-40151",
       "action": "modified",
       "note": "Record updated: Abdelhamid AL KURDI"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52566",
+      "action": "added",
+      "note": "New listing detected: Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52567",
+      "action": "added",
+      "note": "New listing detected: FSB CENTRE 16"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52568",
+      "action": "added",
+      "note": "New listing detected: 16th Centre of the FSB"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52569",
+      "action": "added",
+      "note": "New listing detected: Berserk Bear"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52570",
+      "action": "added",
+      "note": "New listing detected: Dragonfly"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52571",
+      "action": "added",
+      "note": "New listing detected: Energetic Bear"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52572",
+      "action": "added",
+      "note": "New listing detected: Ghost Blizzard"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52573",
+      "action": "added",
+      "note": "New listing detected: Snake"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52574",
+      "action": "added",
+      "note": "New listing detected: Static Tundra"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52575",
+      "action": "added",
+      "note": "New listing detected: Turla"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52576",
+      "action": "added",
+      "note": "New listing detected: Unit 71330"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-52577",
+      "action": "added",
+      "note": "New listing detected: Venomous Bear"
+    },
+    {
+      "date": "2026-12-14",
+      "entity_id": "mtf-43147",
+      "action": "modified",
+      "note": "Record updated: Zhi CHEN"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."
