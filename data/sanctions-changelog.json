@@ -419773,6 +419773,126 @@
       "entity_id": "mtf-43147",
       "action": "modified",
       "note": "Record updated: Zhi CHEN"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52578",
+      "action": "added",
+      "note": "New listing detected: LEAP SOMNANG SECURITY CO., LTD."
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52579",
+      "action": "added",
+      "note": "New listing detected: SOPHAT, Ban"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52580",
+      "action": "added",
+      "note": "New listing detected: KIMLEAP, Phat"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52581",
+      "action": "added",
+      "note": "New listing detected: SECURITY RESPONSE CAMBODIA CO., LTD."
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52582",
+      "action": "added",
+      "note": "New listing detected: BEST CAMBODIA SECURITY SERVICE CO., LTD."
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52583",
+      "action": "added",
+      "note": "New listing detected: ZD SECURITY CO., LTD."
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52584",
+      "action": "added",
+      "note": "New listing detected: DARA SECURITY SERVICE CO., LTD."
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52585",
+      "action": "added",
+      "note": "New listing detected: LAOS MOBILE COMMUNICATIONS SOLE CO LTD"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52586",
+      "action": "added",
+      "note": "New listing detected: Johnson OLONY"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52587",
+      "action": "added",
+      "note": "New listing detected: Johnson OLONEY"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52588",
+      "action": "added",
+      "note": "New listing detected: Johnson Thabo OLONY"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52589",
+      "action": "added",
+      "note": "New listing detected: Johnson ULONY"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52590",
+      "action": "added",
+      "note": "New listing detected: Paul Nang MAJOK"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52591",
+      "action": "added",
+      "note": "New listing detected: General Paul Nang MAJOK"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52592",
+      "action": "added",
+      "note": "New listing detected: Paul NANG"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52593",
+      "action": "added",
+      "note": "New listing detected: Oyet Nathaniel PIERINO"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52594",
+      "action": "added",
+      "note": "New listing detected: Nathaniel OYET"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52595",
+      "action": "added",
+      "note": "New listing detected: Nathaniel Oyet PERI"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52596",
+      "action": "added",
+      "note": "New listing detected: Thomas CIRILLO"
+    },
+    {
+      "date": "2026-12-15",
+      "entity_id": "mtf-52597",
+      "action": "added",
+      "note": "New listing detected: Thomas Cirillo SWAKA"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."

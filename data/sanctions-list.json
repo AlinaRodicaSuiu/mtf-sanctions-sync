@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-14",
+  "last_synchronised": "2026-12-15",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Thu, 10 Dec 2026 15:01:58 GMT",
+      "last_updated": "Tue, 15 Dec 2026 15:03:33 GMT",
       "fetched_this_run": true
     },
     {
@@ -19,7 +19,7 @@
       "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
       "license": "Open Government Licence v3.0",
       "code": "UK",
-      "last_updated": "Mon, 14 Dec 2026 06:56:04 GMT",
+      "last_updated": "Tue, 15 Dec 2026 10:05:20 GMT",
       "fetched_this_run": true
     },
     {
@@ -411163,6 +411163,26 @@
       ]
     },
     {
+      "id": "mtf-52578",
+      "type": "entity",
+      "name": "LEAP SOMNANG SECURITY CO., LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59321",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-52324",
       "type": "person",
       "name": "ROMANOVSCAIA, Ludmila",
@@ -411178,6 +411198,26 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59322",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52579",
+      "type": "person",
+      "name": "SOPHAT, Ban",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59323",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -411218,6 +411258,26 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59326",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52580",
+      "type": "person",
+      "name": "KIMLEAP, Phat",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59327",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -411283,6 +411343,26 @@
       ]
     },
     {
+      "id": "mtf-52581",
+      "type": "entity",
+      "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59331",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-52330",
       "type": "person",
       "name": "SAMSON, Alina",
@@ -411338,6 +411418,26 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59335",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52582",
+      "type": "entity",
+      "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59336",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -411738,6 +411838,66 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59361",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52583",
+      "type": "entity",
+      "name": "ZD SECURITY CO., LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59362",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52584",
+      "type": "entity",
+      "name": "DARA SECURITY SERVICE CO., LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59363",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52585",
+      "type": "entity",
+      "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+      "aliases": [],
+      "country": null,
+      "program": "CYBER4",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59396",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -878401,6 +878561,386 @@
         {
           "code": "UK",
           "source_id": "SSU0012",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52586",
+      "type": "entity",
+      "name": "Johnson OLONY",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52587",
+      "type": "entity",
+      "name": "Johnson OLONEY",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52588",
+      "type": "entity",
+      "name": "Johnson Thabo OLONY",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52589",
+      "type": "entity",
+      "name": "Johnson ULONY",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0014",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52590",
+      "type": "entity",
+      "name": "Paul Nang MAJOK",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52591",
+      "type": "entity",
+      "name": "General Paul Nang MAJOK",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52592",
+      "type": "entity",
+      "name": "Paul NANG",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0015",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52593",
+      "type": "entity",
+      "name": "Oyet Nathaniel PIERINO",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52594",
+      "type": "entity",
+      "name": "Nathaniel OYET",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52595",
+      "type": "entity",
+      "name": "Nathaniel Oyet PERI",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0016",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52596",
+      "type": "entity",
+      "name": "Thomas CIRILLO",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0017",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0017",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        },
+        {
+          "code": "UK",
+          "source_id": "SSU0017",
+          "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52597",
+      "type": "entity",
+      "name": "Thomas Cirillo SWAKA",
+      "aliases": [],
+      "country": null,
+      "program": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "listing_date": "15/12/2026",
+      "imo": null,
+      "flag": null,
+      "vessel_type": null,
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "UK",
+          "source_id": "SSU0017",
           "list_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
         }
       ]
