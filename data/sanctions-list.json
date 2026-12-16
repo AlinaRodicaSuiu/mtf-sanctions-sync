@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-15",
+  "last_synchronised": "2026-12-16",
   "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Tue, 15 Dec 2026 15:03:33 GMT",
+      "last_updated": "Wed, 16 Dec 2026 14:06:14 GMT",
       "fetched_this_run": true
     },
     {
@@ -79138,186 +79138,6 @@
       ]
     },
     {
-      "id": "mtf-03488",
-      "type": "entity",
-      "name": "WAKED MONEY LAUNDERING ORGANIZATION",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18939",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03489",
-      "type": "person",
-      "name": "WAKED HATUM, Nidal Ahmed",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18940",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03490",
-      "type": "person",
-      "name": "WAKED FARES, Abdul Mohamed",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18941",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03491",
-      "type": "person",
-      "name": "WAKED HATUM, Gazy",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18942",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03492",
-      "type": "person",
-      "name": "WAKED HATUM, Jalal Ahmed",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18943",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03493",
-      "type": "person",
-      "name": "WAKED HATUM, Ali",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18944",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03494",
-      "type": "entity",
-      "name": "VIDA PANAMA (ZONA LIBRE) S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18950",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03495",
-      "type": "entity",
-      "name": "GRUPO WISA, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18951",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03496",
-      "type": "entity",
-      "name": "GRUPO W S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-18952",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-03497",
       "type": "entity",
       "name": "HAEJIN SHIP MANAGEMENT COMPANY LIMITED",
@@ -80523,26 +80343,6 @@
       ]
     },
     {
-      "id": "mtf-03543",
-      "type": "person",
-      "name": "WAKED DARWICH, Mohamed Abdo",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19130",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-03544",
       "type": "person",
       "name": "LAREDO DON JUAN, Job",
@@ -80718,746 +80518,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-19142",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03553",
-      "type": "entity",
-      "name": "GRUPO CIMA PANAMA, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19144",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03554",
-      "type": "entity",
-      "name": "INMOBILIARIA ROYPAL, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19146",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03555",
-      "type": "entity",
-      "name": "FELIX B. MADURO S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19147",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03556",
-      "type": "entity",
-      "name": "PANLI HOLDINGS, INC.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19149",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03557",
-      "type": "entity",
-      "name": "NARANJO ABAJO, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19150",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03558",
-      "type": "entity",
-      "name": "SOHO DEVELOPERS, INC.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19151",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03559",
-      "type": "entity",
-      "name": "XZACT, INC.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19155",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03560",
-      "type": "entity",
-      "name": "ALBORADA S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19156",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03561",
-      "type": "entity",
-      "name": "ALBORADA GARDENS, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19157",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03562",
-      "type": "entity",
-      "name": "HOTELERA MUNDIAL, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19158",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03563",
-      "type": "entity",
-      "name": "V.P. PROPERTIES, INC.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19159",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03564",
-      "type": "entity",
-      "name": "SEGOVIA IMPORT & EXPORT CORP.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19161",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03565",
-      "type": "entity",
-      "name": "PANAMA-CHILE INTERNACIONAL, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19162",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03566",
-      "type": "entity",
-      "name": "PLAZA MILENIO, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19165",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03567",
-      "type": "entity",
-      "name": "BIENES RAICES DEL CARIBE, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19167",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03568",
-      "type": "entity",
-      "name": "CACIQUE 1 S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19168",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03569",
-      "type": "entity",
-      "name": "LA GRAN VIA ZONA LIBRE, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19170",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03570",
-      "type": "entity",
-      "name": "RESIDENCIAL CANAL VIEW, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19172",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03571",
-      "type": "entity",
-      "name": "INMOBILIARIA J & M CORP",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19174",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03572",
-      "type": "entity",
-      "name": "NUTRISHOP, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19175",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03573",
-      "type": "entity",
-      "name": "SISTEMA CORESCO, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19176",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03574",
-      "type": "entity",
-      "name": "INVERSIONES LDT, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19178",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03575",
-      "type": "entity",
-      "name": "SERVICIO DE EQUIPO RODANTE INCORPORADO",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19179",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03576",
-      "type": "entity",
-      "name": "MALALA 786, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19180",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03577",
-      "type": "entity",
-      "name": "WAYSIDE CORPORATION",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19182",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03578",
-      "type": "entity",
-      "name": "GLENDOR FINANCE S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19183",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03579",
-      "type": "entity",
-      "name": "LA RIVIERA, PANAMA, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19184",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03580",
-      "type": "entity",
-      "name": "WAREHOUSE OUTLETS, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19186",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03581",
-      "type": "entity",
-      "name": "TROLL PROPERTIES, INC.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19187",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03582",
-      "type": "entity",
-      "name": "INMOBILIARIA MULTI-TIENDAS, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19188",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03583",
-      "type": "entity",
-      "name": "DISTRIBUIDORA MARBELLA, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19190",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03584",
-      "type": "entity",
-      "name": "LAGUNA MAR INTERNACIONAL, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19193",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03585",
-      "type": "entity",
-      "name": "VISION 20-20, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19194",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03586",
-      "type": "entity",
-      "name": "GRUPO CEDRO PANAMA S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19195",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03587",
-      "type": "entity",
-      "name": "ADJUSTMENT BUSINESS CORP.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19198",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03588",
-      "type": "entity",
-      "name": "MEDAL INVERSIONES, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19199",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03589",
-      "type": "entity",
-      "name": "DESARROLLO URBANISTICO DEL ATLANTICO, S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19202",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -81818,26 +80878,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-19276",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-03608",
-      "type": "entity",
-      "name": "WESTLINE ENTERPRISES, INC.",
-      "aliases": [],
-      "country": null,
-      "program": "SDNTK",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-19308",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -217167,26 +216207,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-40204",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-10190",
-      "type": "person",
-      "name": "KIM, Myong Chol",
-      "aliases": [],
-      "country": null,
-      "program": "DPRK3",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-40205",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -377146,6 +376166,26 @@
       ]
     },
     {
+      "id": "mtf-52598",
+      "type": "person",
+      "name": "WHYMS, Khadaff Travaldo",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56444",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-18099",
       "type": "entity",
       "name": "KOVAY GARDENS",
@@ -377261,6 +376301,246 @@
         {
           "code": "OFAC",
           "source_id": "SDN-56485",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52599",
+      "type": "person",
+      "name": "DELANCY, Domonick Cordell",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56522",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52600",
+      "type": "person",
+      "name": "FERGUSON, Darren Arthur",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56523",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52601",
+      "type": "person",
+      "name": "SCAVELLA, Joshua McDonald",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56524",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52602",
+      "type": "person",
+      "name": "DAVIS, Riccardo Adolphus",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56525",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52603",
+      "type": "person",
+      "name": "SYMONETTE, Prince Albert",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56526",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52604",
+      "type": "entity",
+      "name": "TOP NOTCH BUILDERS LIMITED",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56528",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52605",
+      "type": "entity",
+      "name": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56529",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52606",
+      "type": "person",
+      "name": "HIELD, Samson Robert",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56530",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52607",
+      "type": "person",
+      "name": "BOWE, Alecia Shawjuan",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56531",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52608",
+      "type": "entity",
+      "name": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56532",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52609",
+      "type": "entity",
+      "name": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56533",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52610",
+      "type": "entity",
+      "name": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56534",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -378786,6 +378066,66 @@
       ]
     },
     {
+      "id": "mtf-52611",
+      "type": "person",
+      "name": "BOWE JR., Mario Alexander",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56652",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52612",
+      "type": "person",
+      "name": "MEDINA MARMOLEJO, Ricardo",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56653",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52613",
+      "type": "person",
+      "name": "OLIVER, Elvis Elkana",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56654",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-18183",
       "type": "vessel",
       "name": "INTAN PREMIER",
@@ -379806,6 +379146,26 @@
       ]
     },
     {
+      "id": "mtf-52614",
+      "type": "person",
+      "name": "SMITH, Pedro Vincent",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56732",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-18234",
       "type": "person",
       "name": "PICADO GRIJALBA, Jordie Kevin",
@@ -379821,6 +379181,26 @@
         {
           "code": "OFAC",
           "source_id": "SDN-56733",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52615",
+      "type": "person",
+      "name": "ELLIS, Sheikh Vashon",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56734",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -379846,6 +379226,26 @@
       ]
     },
     {
+      "id": "mtf-52616",
+      "type": "person",
+      "name": "DAVIDSON, Danny",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56736",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-18236",
       "type": "person",
       "name": "MC DONAL RODRIGUEZ, Anita Yorleny",
@@ -379866,6 +379266,46 @@
       ]
     },
     {
+      "id": "mtf-52617",
+      "type": "person",
+      "name": "SEYMOUR, Vandyke",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56738",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52618",
+      "type": "person",
+      "name": "SEYMOUR, Raleigh",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56739",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-18237",
       "type": "person",
       "name": "MC DONALD RODRIGUEZ, Estefania",
@@ -379881,6 +379321,26 @@
         {
           "code": "OFAC",
           "source_id": "SDN-56740",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52619",
+      "type": "person",
+      "name": "BASSETT, Dwayne Andrew",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-56741",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -411698,6 +411158,46 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59351",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52620",
+      "type": "entity",
+      "name": "C6-JET",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59352",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52621",
+      "type": "entity",
+      "name": "K.W. PAVING LTD.",
+      "aliases": [],
+      "country": null,
+      "program": "ILLICIT-DRUGS-EO14059",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59353",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
