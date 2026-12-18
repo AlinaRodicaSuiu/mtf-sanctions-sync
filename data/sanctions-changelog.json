@@ -430909,6 +430909,48 @@
       "entity_id": "mtf-50011",
       "action": "modified",
       "note": "Record updated: JSC 'REALIST BANK'"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-52622",
+      "action": "added",
+      "note": "New listing detected: Abu Obeida EL KEFI"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-15659",
+      "action": "removed",
+      "note": "No longer present in source lists: CABELLO CONTRERAS, Daniella Desiree"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-52565",
+      "action": "removed",
+      "note": "No longer present in source lists: Obeida El Kefi ABU"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-20513",
+      "action": "modified",
+      "note": "Record updated: Yevgeniy Vyacheslavovich Orlov"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-44981",
+      "action": "modified",
+      "note": "Record updated: Evgeny Orlov"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-44982",
+      "action": "modified",
+      "note": "Record updated: Yevhen Vyacheslavovych Orlov"
+    },
+    {
+      "date": "2026-12-18",
+      "entity_id": "mtf-49126",
+      "action": "modified",
+      "note": "Record updated: IMO 9299135"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."
