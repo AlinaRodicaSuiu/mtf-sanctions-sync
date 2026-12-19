@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "mode": "live",
-  "last_synchronised": "2026-12-18",
-  "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below. NOTE: EU could not be fetched this run (EU file downloaded but 0 entries were parsed (format change?)) — that source's previously-known entries were kept unchanged rather than removed.",
+  "last_synchronised": "2026-12-19",
+  "note": "Live data, normalised and deduplicated by Monaco Trade Forum from the sources listed below. NOTE: EU could not be fetched this run (HTTP 307 downloading https://webgate.ec.europa.eu/fsd/fsf/public/files/csvFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect) — that source's previously-known entries were kept unchanged rather than removed.",
   "sources": [
     {
       "name": "Specially Designated Nationals and Blocked Persons List (SDN List)",
@@ -10,7 +10,7 @@
       "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
       "license": "U.S. Government work — public domain (17 U.S.C. §105)",
       "code": "OFAC",
-      "last_updated": "Thu, 17 Dec 2026 19:33:15 GMT",
+      "last_updated": "Fri, 18 Dec 2026 16:32:31 GMT",
       "fetched_this_run": true
     },
     {
@@ -706,7 +706,7 @@
       "name": "HAVIN BANK LIMITED",
       "aliases": [],
       "country": null,
-      "program": "CUBA",
+      "program": "CUBA] [CUBA-EO14404",
       "listing_date": null,
       "imo": null,
       "flag": "-0-",
@@ -361835,286 +361835,6 @@
       ]
     },
     {
-      "id": "mtf-17540",
-      "type": "entity",
-      "name": "BABYLON NAVIGATION DMCC",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55083",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17541",
-      "type": "vessel",
-      "name": "ADENA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9254862",
-      "flag": "Liberia",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55084",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17542",
-      "type": "entity",
-      "name": "TRYFO NAVIGATION INC.",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55085",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17543",
-      "type": "vessel",
-      "name": "LILIANA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9297905",
-      "flag": "Liberia",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55086",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17544",
-      "type": "entity",
-      "name": "ODIAR MANAGEMENT S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55089",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17545",
-      "type": "vessel",
-      "name": "CAMILLA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9254850",
-      "flag": "Liberia",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55090",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17546",
-      "type": "entity",
-      "name": "TOPSAIL SHIPHOLDING INC.",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55091",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17547",
-      "type": "vessel",
-      "name": "DELFINA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9256248",
-      "flag": "Liberia",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55092",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17548",
-      "type": "entity",
-      "name": "KEELY SHIPTRADE LIMITED",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55093",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17549",
-      "type": "vessel",
-      "name": "BIANCA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9259927",
-      "flag": "Liberia",
-      "vessel_type": "Chemical/Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55094",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17550",
-      "type": "entity",
-      "name": "PANAREA MARINE S.A.",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": null,
-      "flag": "-0-",
-      "vessel_type": "-0-",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55095",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17551",
-      "type": "vessel",
-      "name": "ROBERTA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9237008",
-      "flag": "Liberia",
-      "vessel_type": "Oil Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55096",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17552",
-      "type": "vessel",
-      "name": "ALEXANDRA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9273260",
-      "flag": "Liberia",
-      "vessel_type": "Crude Oil Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55097",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17553",
-      "type": "vessel",
-      "name": "BELLAGIO",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9299446",
-      "flag": "Liberia",
-      "vessel_type": "Chemical/Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55098",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
       "id": "mtf-17554",
       "type": "entity",
       "name": "GALAXY OIL FZ LLC",
@@ -362130,26 +361850,6 @@
         {
           "code": "OFAC",
           "source_id": "SDN-55099",
-          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
-        }
-      ]
-    },
-    {
-      "id": "mtf-17555",
-      "type": "vessel",
-      "name": "PAOLA",
-      "aliases": [],
-      "country": null,
-      "program": "IRAN-EO13902",
-      "listing_date": null,
-      "imo": "9299458",
-      "flag": "Liberia",
-      "vessel_type": "Chemical/Products Tanker",
-      "identifiers": [],
-      "sources": [
-        {
-          "code": "OFAC",
-          "source_id": "SDN-55100",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
@@ -408202,6 +407902,346 @@
       ]
     },
     {
+      "id": "mtf-52623",
+      "type": "person",
+      "name": "ROCA SANCHEZ, Gustavo Renan",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59364",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52624",
+      "type": "person",
+      "name": "CORONA CHAVEZ, Yuri",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59365",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52625",
+      "type": "person",
+      "name": "RECIO CARBAJAL, Roy Luis",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59366",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52626",
+      "type": "person",
+      "name": "KHALIQ, Iltaph",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59367",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52627",
+      "type": "entity",
+      "name": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59368",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52628",
+      "type": "entity",
+      "name": "MULTISERF TRADE SA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59369",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52629",
+      "type": "person",
+      "name": "ESTRADA JIMENEZ, Leonor de los Dolores",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59370",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52630",
+      "type": "entity",
+      "name": "INTERAUDIT SA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59371",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52631",
+      "type": "entity",
+      "name": "CONSULTORIA ECONOMICA CANEC SA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59372",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52632",
+      "type": "entity",
+      "name": "CENTRO INTERNACIONAL DE LA HABANA SA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59373",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52633",
+      "type": "entity",
+      "name": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59374",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52634",
+      "type": "entity",
+      "name": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59375",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52635",
+      "type": "entity",
+      "name": "SOCIEDAD MERCANTIL ALBUS SA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59376",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52636",
+      "type": "entity",
+      "name": "SUMAI SA",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59377",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52637",
+      "type": "entity",
+      "name": "SHANGHAI BREEZE SHIPPING CO LTD",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59390",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52638",
+      "type": "entity",
+      "name": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59391",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52639",
+      "type": "person",
+      "name": "KRISHNAMURTHI, Gangaikondan Ramasubramaniyan",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59392",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
       "id": "mtf-52585",
       "type": "entity",
       "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
@@ -408217,6 +408257,326 @@
         {
           "code": "OFAC",
           "source_id": "SDN-59396",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52640",
+      "type": "entity",
+      "name": "MANIAC MURDER CULT",
+      "aliases": [],
+      "country": null,
+      "program": "FTO] [SDGT",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59397",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52641",
+      "type": "entity",
+      "name": "U M KHONA AND CO",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59403",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52642",
+      "type": "person",
+      "name": "LAPSIA, Harsh Jayant",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59404",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52643",
+      "type": "person",
+      "name": "LAPSIA, Jayant Laxmichand",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59405",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52644",
+      "type": "entity",
+      "name": "SARMAYEH BONYAN FARAD COMPANY",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59407",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52645",
+      "type": "entity",
+      "name": "BHD DIS TICARET ANONIM SIRKETI",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59408",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52646",
+      "type": "entity",
+      "name": "ARYA POLIMER NIKAN MEHR CO",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59409",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52647",
+      "type": "entity",
+      "name": "EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59410",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52648",
+      "type": "person",
+      "name": "GULYUVA, Kadir Fikret",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59411",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52649",
+      "type": "entity",
+      "name": "QAA ALBAHAR MARINE SERVICES",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59422",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52650",
+      "type": "vessel",
+      "name": "GAS CONCEPT",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": "9386299",
+      "flag": "Barbados",
+      "vessel_type": "LPG Tanker",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59423",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52651",
+      "type": "entity",
+      "name": "SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59424",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52652",
+      "type": "entity",
+      "name": "AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59425",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52653",
+      "type": "entity",
+      "name": "BRIDGE ALNAHDAH UNITED INVESTMENT",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59426",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52654",
+      "type": "entity",
+      "name": "SALAM AND CO",
+      "aliases": [],
+      "country": null,
+      "program": "IRAN-EO13846",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59427",
+          "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
+        }
+      ]
+    },
+    {
+      "id": "mtf-52655",
+      "type": "entity",
+      "name": "EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE",
+      "aliases": [],
+      "country": null,
+      "program": "CUBA-EO14404",
+      "listing_date": null,
+      "imo": null,
+      "flag": "-0-",
+      "vessel_type": "-0-",
+      "identifiers": [],
+      "sources": [
+        {
+          "code": "OFAC",
+          "source_id": "SDN-59430",
           "list_url": "https://sanctionslist.ofac.treas.gov/Home/SdnList"
         }
       ]
