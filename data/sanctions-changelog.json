@@ -451219,6 +451219,18 @@
       "entity_id": "mtf-52459",
       "action": "modified",
       "note": "Record updated: Vasiliy Nikolaevich TIKMENOV"
+    },
+    {
+      "date": "2026-12-23",
+      "entity_id": "mtf-51675",
+      "action": "removed",
+      "note": "No longer present in source lists: Syriatel"
+    },
+    {
+      "date": "2026-12-23",
+      "entity_id": "mtf-43147",
+      "action": "modified",
+      "note": "Record updated: Zhi Chen"
     }
   ],
   "note": "Live changelog — append-only history of Monaco Trade Forum sanctions data synchronisations."
